@@ -1,18 +1,18 @@
-# Introduction
+## Introduction
 
-This how to describes installing Entware-ng for the Tomato open-source router firmware.
+This how to describes installing Entware-ng for the Tomato open-source router firmware. Originally posted [here](https://gist.github.com/dferg/833aade513965d78b43d).
 
-## Requirements
+### Requirements
 
 * USB stick - 8MB or more in size,
 * USB-capable router running TomatoUSB.
 
 
-# Install Entware-ng
+## Install Entware-ng
 
 Pick a USB stick that you can dedicate to your router since it will be completely erased by the following process.
 
-## Configure the GUI for Entware-ng
+### Configure the GUI for Entware-ng
 
 In the web GUI, go to the "USB and NAS->USB Support" section and tick the following options:
 
@@ -87,6 +87,6 @@ There are a number of useful, general purpose packages that you might want to in
     opkg update
     opkg install bash mc hdparm
 
-# Verify the installation
+## Verify the installation
 
 Reboot the router by clicking the "Reboot..." option in the web GUI. Once it restarts, ssh to the router and run "opkg list". You should get a list of possible packages that you can install. If you don't, something went wrong. Make sure that /opt is mounted (use the df command).
