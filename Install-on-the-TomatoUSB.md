@@ -32,9 +32,7 @@ Paste this text into the "Run before unmounting" box:
     #!/bin/sh
     /opt/etc/init.d/rc.unslung stop
     sleep 15
-    for i in `cat /proc/mounts | awk '/ext3/{print($1)}'` ; do
-      mount -o remount,ro $i
-    done
+    umount /opt
 
 Click the "Save" button and then check the "USB Status" at the bottom of the screen. If your USB stick is mounted, click "Unmount". In subsequent steps, we are going to format the USB stick, so we don't want it mounted.
 
@@ -78,7 +76,7 @@ Replace the /dev/sdb1 below with the path to your newly created partition.
 ## Perform the entware install
 
     mount /opt
-    entware-install.sh
+    wget -O - http://entware.zyxmon.org/binaries/mipsel/installer/installer.sh | sh
 
 ## Install useful packages (optional)
 
