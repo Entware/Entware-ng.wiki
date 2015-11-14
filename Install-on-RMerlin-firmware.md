@@ -1,0 +1,1 @@
+Detailed HOW-TO, written by @TeHashX is [here](https://www.hqt.ro/how-to-install-new-generation-entware).
