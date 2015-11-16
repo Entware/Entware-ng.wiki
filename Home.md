@@ -29,7 +29,7 @@ See `Install on...` from right column to find out how to use Entware-ng on your 
 
 ## Internals
 
-Entware-ng uses OpenWrt buildroot to compile packages. Some of packages are came from OpenWrt, others are unique. We syncs our sources with OpenWrt feeds and update our own packages approx. once per month, catching bugs and adding some enhancements all time between syncs.
+Entware-ng uses OpenWrt buildroot to compile packages. Some of packages came from OpenWrt, others are unique. We syncs our sources with OpenWrt feeds and update our own packages approx. once per month, catching bugs and adding some enhancements all time between syncs.
 
 Some information about toolchains:
 * MIPS feed uses GCC 4.8.5, uClibc-ng 1.0.8 and kernel 2.6.22.19 slightly modified in wl500g project,
