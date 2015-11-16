@@ -4,8 +4,6 @@ Models with arm & intel processors are [supported](http://forum.synology.com/wik
 
 ## Deploying Entware-ng
 
-How to install it?
-
 Create a folder on your hdd (outside rootfs)
 ```
 mkdir -p /volume1/@entware-ng/opt
@@ -25,14 +23,17 @@ for x86-32 - `wget -O - http://entware.zyxmon.org/binaries/x86-32/installer/entw
 
 for x86-64 -  `wget -O - http://entware.zyxmon.org/binaries/x86-64/installer/entware_install.sh | /bin/sh`
 
+Now edit `/etc/rc.local` file with a text editor and insert `/bin/ln -sf /volume1/@entware-ng/opt /opt` string and `/opt/etc/init.d/rc.unslung start` in the end of this file.
+
+Add the following line in the end of `/root/.profile` file.
+
+```
+. /Apps/opt/etc/profile
+```
+
+Reboot your NAS.
+
 
 ## Tips
 
-Firmware update erases `/opt` folder. You can deploy Entware-ng outside of rootfs and create symlink to `/opt`:
-```
-/opt/etc/init.d/rc.unslung stop
-mkdir /volume1/@entware-ng
-mv /opt /volume1/@entware-ng/
-/bin/ln -sf /volume1/@entware-ng/opt /opt
-```
-Now edit `/etc/rc.local` file with a text editor and insert `/bin/ln -sf /volume1/@entware-ng/opt /opt` string before `/opt/etc/init.d/rc.unslung start`.
+Firmware update erases `/opt` folder. You should deploy Entware-ng outside of rootfs and create symlink to `/opt`. After firmware update you may need to edit `/etc/rc.local` and `/root/.profile` files once more.
