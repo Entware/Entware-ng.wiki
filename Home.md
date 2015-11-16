@@ -1,12 +1,6 @@
 ## Welcome to the Entware-ng!
 
-This is software repository for embedded devices like routers or network attached storages. About 1800 packages are available at moment of writing this article. You can browse it at:
-
-* armv5 - http://entware.zyxmon.org/binaries/armv5/Packages.html
-* armv7 - http://entware.zyxmon.org/binaries/armv7/Packages.html
-* mipsel - http://entware.zyxmon.org/binaries/mipsel/Packages.html
-* x86-32 - http://entware.zyxmon.org/binaries/x86-32/Packages.html
-* x86-64 - http://entware.zyxmon.org/binaries/x86-64/Packages.html
+This is software repository for embedded devices like routers or network attached storages. About 1800 packages are available at moment of writing this article. 
 
 Feel free to ask new packages [here](https://github.com/Entware-ng/Entware-ng/issues), if your request will be supported by one or more users, it will be added to repo. Be ready to provide a feedback about package you asked before.
 
