@@ -15,7 +15,7 @@ There no any central forum for Entware-ng users, different devices are discussin
 * asuswrt-merlin and asuswrt - http://www.snbforums.com/forums/asus-wireless.37
 * TomatoUSB - http://www.linksysinfo.org/index.php?forums/tomato-firmware.33
 * wl500g - http://wl500g.info/forum.php
-* QNAP - ?
+* QNAP - http://forum.qnap.com/viewforum.php?f=351 (registration is needed),
 * Synology - ?
 * Russian discussion - http://forums.zyxmon.org/viewtopic.php?f=5&t=5240
 
