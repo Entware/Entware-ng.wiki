@@ -4,7 +4,7 @@ This is software repository for embedded devices like routers or network attache
 
 Feel free to ask new packages [here](https://github.com/Entware-ng/Entware-ng/issues), if your request will be supported by one or more users, it will be added to repo. Be ready to provide a feedback about package you asked before.
 
-There no any central forum for Entware-ng users, different devices are discussing in several threads:
+There no any central forum for Entware-ng users, different devices are discussed in separate threads:
 
 * asuswrt-merlin and asuswrt - http://www.snbforums.com/forums/asus-wireless.37
 * TomatoUSB - http://www.linksysinfo.org/index.php?forums/tomato-firmware.33
