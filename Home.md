@@ -37,8 +37,3 @@ Some information about toolchains:
 * ARMv5, x86, x64 feeds are on GCC 4.8.5, Glibc 2.22 and vanilla 2.6.32 LTS kernel.
 
 Every binary from repo uses no any libraries outside of `/opt` folder. No any kernel modules are provided as long as it may be (and will do!) incompatible with current firmware. 
-
-
-## Credits
-
-We wish to say thanks to 
