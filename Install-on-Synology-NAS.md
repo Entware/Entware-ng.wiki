@@ -28,7 +28,7 @@ Now edit `/etc/rc.local` file with a text editor and insert `/bin/ln -sf /volume
 Add the following line in the end of `/root/.profile` file.
 
 ```
-. /Apps/opt/etc/profile
+. /opt/etc/profile
 ```
 
 Reboot your NAS.
