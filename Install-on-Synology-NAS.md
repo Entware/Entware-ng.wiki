@@ -1,6 +1,6 @@
 ## Introduction
 
-Models with arm & intel processors are [supported](http://forum.synology.com/wiki/index.php/What_kind_of_CPU_does_my_NAS_have). DSM version must be 3.2 or higher. Use armv5 installer for Marvell Kirkwood mv6282 cpu, you can use armv7 installer for newer cpu's.
+Models with arm & intel processors are [supported](http://forum.synology.com/wiki/index.php/What_kind_of_CPU_does_my_NAS_have). DSM version must be 3.2 or higher. Use armv5 installer for Marvell Kirkwood mv6282 cpu, you can use armv7 installer for newer arm cpu's. Although armv7 repo was compiled with cortex-a9 optimization it was successfully tested on  Marvell Armada XP based NAS. 
 
 ## Deploying Entware-ng
 
