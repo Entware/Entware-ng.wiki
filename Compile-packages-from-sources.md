@@ -37,7 +37,7 @@ You can build one package (squid in example) with all its dependencies by:
 ```
 make package/squid/compile
 ```
-If something goes wrong, you make turn on verbose mode by adding `V=s`:
+If something goes wrong, turn on verbose mode by adding `V=s`:
 ```
 make package/tmux/compile V=s
 ```
