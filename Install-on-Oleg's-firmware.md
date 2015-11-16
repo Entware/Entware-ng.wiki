@@ -4,6 +4,8 @@ You can use Entware on [Oleg's firmware](https://github.com/wl500g/wl500g). Plea
 
 ASUS RT-N16, RT-N15U, RT-N12, RT-N12B1, RT-N10, RT-N10U, RT-N10UB1 meets Entware-ng requirements.
 
+Prepare USB disk with one ext2/ext3 partition.
+
 ## Start scripts
 
 Open telnet/ssh console and copy & paste:
