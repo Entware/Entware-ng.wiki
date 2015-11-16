@@ -46,11 +46,11 @@ You can speed up compilation on multiprocessor systems by running several build 
 make -j4 package/compile
 ```
 ## You can run make in several steps:
-
+```
 make tools/install
 make toolchain/install
 make target/compile
 make package/compile
 ```
-This can be usefull if do not need to build all packages. Replace the last command with the command to build the package you need.
+This can be useful if do not need to build all packages. Replace the last command with the command to build the package you need.
  
