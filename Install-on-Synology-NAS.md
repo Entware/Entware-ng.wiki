@@ -10,7 +10,7 @@ mkdir -p /volume1/@entware-ng/opt
 ```
 Create a symlink /opt to this folder
 ```
-mkdir -p /opt
+rmdir -rf /opt
 ln -sf /volume1/@entware-ng/opt /opt
 ```
 Run install script 
