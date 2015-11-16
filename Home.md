@@ -40,7 +40,7 @@ Entware-ng uses OpenWrt buildroot to compile packages. Some of packages are came
 Some information about toolchains:
 * MIPS feed uses GCC 4.8.5, uClibc-ng 1.0.8 and kernel 2.6.22.19 slightly modified in wl500g project,
 * ARMv7 feed uses GCC 4.8.5, Glibc 2.22 and vanilla 2.6.36 LTS kernel,
- ARMv5, x86, x64 feeds are on GCC 4.8.5, Glibc 2.22 and 2.6.32 LTS kernel.
+* ARMv5, x86, x64 feeds are on GCC 4.8.5, Glibc 2.22 and vanilla 2.6.32 LTS kernel.
 
 Every binary from repo uses no any libraries outside of `/opt` folder. No any kernel modules are provided as long as it may be (and will do!) incompatible with current firmware. 
 
