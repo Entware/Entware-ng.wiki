@@ -75,9 +75,15 @@ Replace the /dev/sdb1 below with the path to your newly created partition.
 
 ## Perform the entware install
 
-    mount /opt
-    wget -O - http://entware.zyxmon.org/binaries/mipsel/installer/installer.sh | sh
-
+After reboot, Open telnet/ssh console and type following command.
+* On ARM devices:
+```
+wget -O - http://entware.zyxmon.org/binaries/armv7/installer/entware_install.sh | sh
+```
+* On MIPS devices:
+```
+wget -O - http://entware.zyxmon.org/binaries/mipsel/installer/installer.sh | sh
+``` 
 ## Install useful packages (optional)
 
 There are a number of useful, general purpose packages that you might want to install. ssh to the router and run the following (these on the list are just some examples):
