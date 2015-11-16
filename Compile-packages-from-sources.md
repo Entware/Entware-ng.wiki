@@ -30,4 +30,20 @@ make
 ```
 
 Please refer [OpenWrt buildroot documentation](http://wiki.openwrt.org/about/toolchain) for more details.
+
+### Tips
+
+You can build one package (squid in example) with all its dependencies by:
+```
+make package/squid/compile
+```
+If something goes wrong, you make turn on verbose mode by adding `V=s`:
+```
+make package/tmux/compile V=s
+```
+You can speed up compilation on multiprocessor systems by running several build threads simultaneously by adding `-jN`:
+```
+make -j4 package/compile
+```
+
  
