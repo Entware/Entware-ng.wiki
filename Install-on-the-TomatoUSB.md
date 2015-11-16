@@ -84,13 +84,7 @@ wget -O - http://entware.zyxmon.org/binaries/armv7/installer/entware_install.sh 
 ```
 wget -O - http://entware.zyxmon.org/binaries/mipsel/installer/installer.sh | sh
 ``` 
-## Install useful packages (optional)
-
-There are a number of useful, general purpose packages that you might want to install. ssh to the router and run the following (these on the list are just some examples):
-
-    opkg update
-    opkg install bash mc hdparm
 
 ## Verify the installation
 
-Reboot the router by clicking the "Reboot..." option in the web GUI. Once it restarts, ssh to the router and run "opkg list". You should get a list of possible packages that you can install. If you don't, something went wrong. Make sure that /opt is mounted (use the df command).
+Reboot the router by clicking the `Reboot...` option in the web GUI. Once it restarts, ssh to the router and run `opkg list`. You should get a list of possible packages that you can install. If you don't, something went wrong. Make sure that /opt is mounted (use the `df` command).
