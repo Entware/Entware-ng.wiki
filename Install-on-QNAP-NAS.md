@@ -1,6 +1,6 @@
 ## Introduction
 
-Entware-ng can be installed using QPKG system. Download [this package](http://entware.zyxmon.org/binaries/other/Entware-ng_0.96.qpkg) and install it from Web interface.
+Entware-ng can be installed using QPKG system. Download [this package](http://entware.zyxmon.org/binaries/other/Entware-ng_0.96.qpkg) and install it from App Center.
 
 This package will autodetect NAS platform and deploy appropriate Entware binaries. Following platforms are supported:
 * armv5,
