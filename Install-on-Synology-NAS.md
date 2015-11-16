@@ -16,10 +16,15 @@ mkdir -p /opt
 ln -sf /volume1/@entware-ng/opt /opt
 ```
 Run install script 
+
 for armv5 - `wget -O - http://entware.zyxmon.org/binaries/armv5/installer/entware_install.sh | /bin/sh`
+
 for armv7 - `wget -O - http://entware.zyxmon.org/binaries/armv7/installer/entware_install.sh | /bin/sh`
+
 for x86-32 - `wget -O - http://entware.zyxmon.org/binaries/x86-32/installer/entware_install.sh | /bin/sh`
+
 for x86-64 -  `wget -O - http://entware.zyxmon.org/binaries/x86-64/installer/entware_install.sh | /bin/sh`
+
 
 ## Tips
 
