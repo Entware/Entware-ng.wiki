@@ -4,20 +4,20 @@ Models with arm & intel processors are [supported](http://forum.synology.com/wik
 
 ## Deploying Entware-ng
 
-1. Create a folder on your hdd (outside rootfs)
+(1) Create a folder on your hdd (outside rootfs)
 ```
 mkdir -p /volume1/@entware-ng/opt
 
 ```
 Make sure that /opt folder is empty (Optware is not installed), we will **remove** /opt folder with its contents at this step.
 
-2. Create a symlink /opt to this folder
+(2) Create a symlink /opt to this folder
 ```
 rm -rf /opt
 ln -sf /volume1/@entware-ng/opt /opt
 ```
 
-3. Run install script 
+(3) Run install script 
 
 for armv5 - `wget -O - http://entware.zyxmon.org/binaries/armv5/installer/entware_install.sh | /bin/sh`
 
@@ -27,7 +27,7 @@ for x86-32 - `wget -O - http://entware.zyxmon.org/binaries/x86-32/installer/entw
 
 for x86-64 -  `wget -O - http://entware.zyxmon.org/binaries/x86-64/installer/entware_install.sh | /bin/sh`
 
-4. **Now edit `/etc/rc.local` file with a text editor** and insert strings
+(4) **Now edit `/etc/rc.local` file with a text editor** and insert strings
 
 ```
 /bin/ln -sf /volume1/@entware-ng/opt /opt
