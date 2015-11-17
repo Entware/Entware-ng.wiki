@@ -25,6 +25,7 @@ See `Install on...` from right column to find out how to use Entware-ng on your 
 * ARMv5, ARMv7, MIPSEL, x86 or x64 platform,
 * rewritable `/opt` folder (as a part of rootfs or external drive),
 * ability to run `/opt/etc/init.d/rc.unslung start` after boot and `/opt/etc/init.d/rc.unslung stop` before shutdown.
+* (optional) ability to run `/opt/etc/profile` for interactive ssh/telnet shells.
 
 
 ## Internals
