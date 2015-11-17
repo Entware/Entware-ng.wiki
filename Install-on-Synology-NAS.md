@@ -11,7 +11,7 @@ mkdir -p /volume1/@entware-ng/opt
 ```
 Make sure that /opt folder is empty (Optware is not installed), we will **remove** /opt folder with its contents at this step.
 
-(2) Create a symlink /opt to this folder
+(2) Remove `/opt` and create a symlink
 ```
 rm -rf /opt
 ln -sf /volume1/@entware-ng/opt /opt
@@ -64,4 +64,4 @@ mount -o bind /volume1/@entware-ng/opt /opt
 /opt/etc/init.d/rc.unslung start
 ```
 
-Firmware update erases `/opt` folder. You should deploy Entware-ng outside of rootfs and create symlink to `/opt`. After firmware update you may need to edit `/etc/rc.local` and `/root/.profile` files once more.
+Firmware update erases `/opt` folder. You should deploy Entware-ng outside of rootfs and create symlink to `/opt` or use `mount -o bind`. After firmware update you may need to edit `/etc/rc.local` and `/root/.profile` files once more.
