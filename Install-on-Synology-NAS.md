@@ -4,27 +4,20 @@ Models with arm & intel processors are [supported](http://forum.synology.com/wik
 
 ## Deploying Entware-ng
 
-Create a folder on your hdd (outside rootfs)
+1. Create a folder on your hdd (outside rootfs)
 ```
 mkdir -p /volume1/@entware-ng/opt
 
 ```
 Make sure that /opt folder is empty (Optware is not installed), we will **remove** /opt folder with its contents at this step.
 
-Create a symlink /opt to this folder
+2. Create a symlink /opt to this folder
 ```
 rm -rf /opt
 ln -sf /volume1/@entware-ng/opt /opt
 ```
 
-Another option is to use `mount -o bind` instead of creating symlink:
-
-```
-mkdir -p /opt
-mount -o bind /volume1/@entware-ng/opt /opt
-```
-
-Run install script 
+3. Run install script 
 
 for armv5 - `wget -O - http://entware.zyxmon.org/binaries/armv5/installer/entware_install.sh | /bin/sh`
 
@@ -34,23 +27,14 @@ for x86-32 - `wget -O - http://entware.zyxmon.org/binaries/x86-32/installer/entw
 
 for x86-64 -  `wget -O - http://entware.zyxmon.org/binaries/x86-64/installer/entware_install.sh | /bin/sh`
 
-**Now edit `/etc/rc.local` file with a text editor** and insert strings
+4. **Now edit `/etc/rc.local` file with a text editor** and insert strings
 
 ```
 /bin/ln -sf /volume1/@entware-ng/opt /opt
-```
-
-or
-```
-mkdir -p /opt
-mount -o bind /volume1/@entware-ng/opt /opt
-```
-
-and
-```
 /opt/etc/init.d/rc.unslung start
 ```
-in the end of this file. The last line ensures that Entware servises will be started at boot.
+
+in the end of this file. The last line ensures that Entware services will be started at boot.
 
 **Add the following line in the end of `/root/.profile` file.**
 
@@ -58,9 +42,26 @@ in the end of this file. The last line ensures that Entware servises will be sta
 . /opt/etc/profile
 ```
 
+It will add /opt/bin and /opt/sbin to the PATH variable for interactive login.
+
 Reboot your NAS.
 
 
 ## Tips
+
+You can use `mount -o bind` instead of creating symlinks. In this case execute the following commands on step 2:
+
+```
+mkdir -p /opt
+mount -o bind /volume1/@entware-ng/opt /opt
+```
+
+and insert the following lines to /etc/rc.local on step 4:
+
+```
+mkdir -p /opt
+mount -o bind /volume1/@entware-ng/opt /opt
+/opt/etc/init.d/rc.unslung start
+```
 
 Firmware update erases `/opt` folder. You should deploy Entware-ng outside of rootfs and create symlink to `/opt`. After firmware update you may need to edit `/etc/rc.local` and `/root/.profile` files once more.
