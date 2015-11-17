@@ -9,13 +9,15 @@ Create a folder on your hdd (outside rootfs)
 mkdir -p /volume1/@entware-ng/opt
 
 ```
-Make sure that /opt folder is empty (Optware is not installed), we will **remove** /opt folder with contents at this step. Create a symlink /opt to this folder
+Make sure that /opt folder is empty (Optware is not installed), we will **remove** /opt folder with its contents at this step.
+
+Create a symlink /opt to this folder
 ```
 rm -rf /opt
 ln -sf /volume1/@entware-ng/opt /opt
 ```
 
-Another option is to use `mount -o bind` at this step:
+Another option is to use `mount -o bind` instead of creating symlink:
 
 ```
 mkdir -p /opt
@@ -32,7 +34,23 @@ for x86-32 - `wget -O - http://entware.zyxmon.org/binaries/x86-32/installer/entw
 
 for x86-64 -  `wget -O - http://entware.zyxmon.org/binaries/x86-64/installer/entware_install.sh | /bin/sh`
 
-**Now edit `/etc/rc.local` file with a text editor** and insert `/bin/ln -sf /volume1/@entware-ng/opt /opt` (or `mkdir -p /opt; mount -o bind /volume1/@entware-ng/opt /opt`)  string and `/opt/etc/init.d/rc.unslung start` in the end of this file.
+**Now edit `/etc/rc.local` file with a text editor** and insert strings
+
+```
+/bin/ln -sf /volume1/@entware-ng/opt /opt
+```
+
+or
+```
+mkdir -p /opt
+mount -o bind /volume1/@entware-ng/opt /opt
+```
+
+and
+```
+/opt/etc/init.d/rc.unslung start
+```
+in the end of this file. The last line ensures that Entware servises will be started at boot.
 
 **Add the following line in the end of `/root/.profile` file.**
 
