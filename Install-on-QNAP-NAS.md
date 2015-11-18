@@ -14,7 +14,7 @@ On Intel based devices with 64-bit kernel you can manually choose between x64 an
 
 ## Upgrading from Qnapware
 
-You can upgrade from previously used [Qnapware](https://github.com/zyxmon/qnapware) by:
+After installing Entware-ng you can install all the packages from [Qnapware](https://github.com/zyxmon/qnapware) by running:
 ```
 wget -O - http://entware.zyxmon.org/binaries/other/qnapware-to-entware-ng.sh | /bin/sh
 ```
