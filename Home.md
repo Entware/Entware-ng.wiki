@@ -22,7 +22,7 @@ See `Install on...` from right column to find out how to use Entware-ng on your 
 
 ## Using repo
 
-Entware-ng uses OPKG package manager, detailed help can be found [here](https://wiki.openwrt.org/doc/techref/opkg). Lets find transmission packages and install it's Web UI with dependencies:
+Entware-ng uses OPKG package manager, detailed help can be found [here](https://wiki.openwrt.org/doc/techref/opkg). Lets find transmission packages and install it's Web UI with dependencies, just for example:
 ```
 # opkg update
 Downloading http://entware.zyxmon.org/binaries/mipsel/Packages.gz.
