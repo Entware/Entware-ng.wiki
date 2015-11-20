@@ -15,7 +15,7 @@ iptables -I INPUT -p udp --destination-port 51413 -j ACCEPT
 ## Installation
 
 ```
-opkg install transmission-web
+opkg install transmission-web nano
 ```
 Create the data directories (adjust as desired):
 ```
@@ -49,8 +49,10 @@ Everything is now configured.  You can manually start it immediately (it will au
 ```
 /opt/etc/init.d/S88transmission start
 ```
-Access it through http://<IP address of device>:9091/transmission 
-
+Access it through 
+```
+http://<Your device IP>:9091/transmission 
+```
 
 ## Links
 
