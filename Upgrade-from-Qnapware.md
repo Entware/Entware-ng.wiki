@@ -5,7 +5,7 @@ You can upgrade existing [Qnapware](https://github.com/zyxmon/qnapware) packages
 wget -qO - http://entware.zyxmon.org/binaries/other/qnapware-to-entware-ng.sh | sh
 ```
 
-Some of packages need to be re-configured. Qnapware used `/Apps/op`t prefix which is replaced by `/opt` now.
+Some of packages need to be re-configured. Qnapware used `/Apps/opt` prefix which is replaced by `/opt` now.
 
 ## Details 
 
