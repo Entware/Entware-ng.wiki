@@ -5,8 +5,7 @@ You can upgrade existing [Qnapware](https://github.com/zyxmon/qnapware) packages
 wget -qO - http://entware.zyxmon.org/binaries/other/qnapware-to-entware-ng.sh | sh
 ```
 
-Some of packages need to be re-configured. Qnapware used `/Apps/opt` prefix which is replaced by `/opt` now.
-
+Some of packages need to be re-configured. 
 ## Details 
 
 Script will do following steps:
@@ -22,5 +21,6 @@ Script will do following steps:
 Please keep in mind:
 
 * Upgrade will abort if you are logged on via ssh/telnetd daemon from Qnapware. This services will be stopped during upgrade.
-* Some of packages may need to be re-configured after upgrade, you may (optionally) backup valuable info from /opt folder before upgrade.
+* Some of packages may need to be re-configured after upgrade. Qnapware used `/Apps/opt` prefix which is replaced by `/opt` now.
+* You may (optionally) backup valuable info from /opt folder before upgrade.
 
