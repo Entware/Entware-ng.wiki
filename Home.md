@@ -19,7 +19,7 @@ See `Install on...` from right column to find out how to use Entware-ng on your 
 * ability to run `/opt/etc/init.d/rc.unslung start` after boot and `/opt/etc/init.d/rc.unslung stop` before shutdown.
 * (optional) ability to run `/opt/etc/profile` for interactive ssh/telnet shells.
 
-See [[Upgrade from Entware|Upgrade from Entware]] if you've got working Entware installation.
+See `Upgrade from...` from right column if you've got working Entware, Entware-arm or Qnapware installation.
 
 
 ## Using repo
