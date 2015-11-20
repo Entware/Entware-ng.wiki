@@ -23,7 +23,7 @@ and proceeding a link from terminal.
 
 ## Record screencasts
 
-When you are ready to record screencast, type
+When you are ready to record, type
 ```
 asciinema
 ```
