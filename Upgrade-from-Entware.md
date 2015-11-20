@@ -2,12 +2,6 @@
 
 You can upgrade existing Entware packages by running upgrade script.
 
-* ARMv7 users:
-```
-wget -qO - http://entware.zyxmon.org/binaries/armv7/installer/entware.armv7-upgrade.sh | sh
-```
-
-* MIPS users:
 ```
 wget -qO - http://entware.zyxmon.org/binaries/mipsel/installer/upgrade.sh | sh
 ```
