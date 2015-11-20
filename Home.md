@@ -44,6 +44,7 @@ Installing transmission-daemon (2.84-4) to root...
 Downloading http://entware.zyxmon.org/binaries/mipsel/transmission-daemon_2.84-4_mipselsf.ipk.
 ...
 ```
+See `Using...` articles from right column to find out some use cases.
 
 
 ## Internals
