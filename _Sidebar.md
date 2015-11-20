@@ -4,8 +4,8 @@
   * 2.2
   * 2.3
   * 2.4
-* Upgrading...
-  * [[from Entware|https://github.com/Entware-ng/Entware-ng/wiki/Upgrade-from-Entware]]
+* Upgrading from...
+  * [[Entware|https://github.com/Entware-ng/Entware-ng/wiki/Upgrade-from-Entware]]
   * 3.2
   * 3.3
   * 3.4
