@@ -23,11 +23,11 @@ and proceeding a link from terminal.
 
 ## Record screencasts
 
-When you are ready to record, type
+When you are ready to record, type:
 ```
 asciinema
 ```
-record some terminal work then type `Ctrl+d` or type `exit` to stop record. Asciinema will ask you can about uploading new screencast.
+Record some terminal work then press `Ctrl+d` or type `exit` to stop. Asciinema will ask you can about uploading new screencast.
 
 
 ## Links
