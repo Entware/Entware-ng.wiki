@@ -61,7 +61,7 @@ Type: `scanimage --test`, your device should start testing and display status.
 * On start-up put the router's ip/host
 
 
- ## Links
+## Links
 
 * SANE - http://www.sane-project.org/
 * Original How-To - https://github.com/RMerl/asuswrt-merlin/wiki/Network-Scanning-With-Sane
