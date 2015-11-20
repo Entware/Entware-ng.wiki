@@ -32,8 +32,9 @@ Record some terminal work then press `Ctrl+d` or type `exit` to stop. Asciinema 
 
 ## Links
 
-Here is some records make on home routers, using asciinema package from Entware-ng:
+Here is some records examples made on home routers, using asciinema package from Entware-ng:
 
 * Tetris network battle between @zyxmon and @ryzhovau -  http://asciinema.org/a/6733
-* IRSSI IRC chat - https://asciinema.org/a/7999
+* Irssi IRC chat at #asuswrt, dal.net - https://asciinema.org/a/7999
 * Dungeon crawl game - https://asciinema.org/a/524
+* Using I2P daemon - https://asciinema.org/a/17485
