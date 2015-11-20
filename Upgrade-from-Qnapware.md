@@ -5,7 +5,7 @@ You can upgrade existing [Qnapware](https://github.com/zyxmon/qnapware) packages
 wget -qO - http://entware.zyxmon.org/binaries/other/qnapware-to-entware-ng.sh | sh
 ```
 
-Some of packages need to be re-configured. 
+
 ## Details 
 
 Script will do following steps:
