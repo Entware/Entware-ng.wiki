@@ -1,4 +1,4 @@
-## Welcome to the Entware-ng!
+## Welcome!
 
 This is software repository for embedded devices like routers or network attached storages. About 1800 packages are available at moment of writing this article. 
 
