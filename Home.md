@@ -4,14 +4,6 @@ This is software repository for embedded devices like routers or network attache
 
 Feel free to ask new packages [here](https://github.com/Entware-ng/Entware-ng/issues), if your request will be supported by one or more users, it will be added to repo. Be ready to provide a feedback about package you asked before.
 
-There no any central forum for Entware-ng users, different devices are discussed in separate threads:
-
-* asuswrt-merlin and asuswrt - http://www.snbforums.com/forums/asus-wireless.37
-* TomatoUSB - http://www.linksysinfo.org/index.php?forums/tomato-firmware.33
-* wl500g - http://wl500g.info/forum.php
-* QNAP - http://forum.qnap.com/viewforum.php?f=351 (registration is needed),
-* Synology - http://forum.synology.com/enu/viewtopic.php?f=40&t=95346
-* Russian discussion - http://forums.zyxmon.org/viewtopic.php?f=5&t=5240
 
 ## History
 
@@ -38,3 +30,17 @@ Some information about toolchains:
 * ARMv5, x86, x64 feeds are on GCC 4.8.5, Glibc 2.22 and vanilla 2.6.32 LTS kernel.
 
 Every binary from repo uses no any libraries outside of `/opt` folder. No any kernel modules are provided as long as it may be (and will do!) incompatible with current firmware. 
+
+
+## Contacts
+
+There is no any central forum for Entware-ng users, different devices are discussed in separate threads:
+
+* asuswrt-merlin and asuswrt - http://www.snbforums.com/forums/asus-wireless.37
+* TomatoUSB - http://www.linksysinfo.org/index.php?forums/tomato-firmware.33
+* wl500g - http://wl500g.info/forum.php
+* QNAP - http://forum.qnap.com/viewforum.php?f=351 (registration is needed),
+* Synology - http://forum.synology.com/enu/viewtopic.php?f=40&t=95346
+* Russian discussion - http://forums.zyxmon.org/viewtopic.php?f=5&t=5240
+
+
