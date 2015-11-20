@@ -12,7 +12,7 @@ opkg install asciinema
 
 ## Configuration
 
-Configuration is optional. You may edit description or deleted uploaded screencasts after authorization.
+Configuration is optional. You may edit description or delete uploaded screencasts after authorization.
 * Authorize on <https://asciinema.org/>
 * Authenticate installed asciinema instance by typing:
 ```
