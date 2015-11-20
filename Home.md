@@ -20,6 +20,32 @@ See `Install on...` from right column to find out how to use Entware-ng on your 
 * (optional) ability to run `/opt/etc/profile` for interactive ssh/telnet shells.
 
 
+## Using repo
+
+Entware-ng uses OPKG package manager, detailed help can be found [here](https://wiki.openwrt.org/doc/techref/opkg). Lets find transmission packages and install it's Web UI with dependencies:
+```
+# opkg update
+Downloading http://entware.zyxmon.org/binaries/mipsel/Packages.gz.
+Updated list of available packages in /opt/var/opkg-lists/entware-ng.
+
+# opkg list transmission*
+transmission-cli - 2.84-4 - CLI utilities for transmission.
+transmission-daemon - 2.84-4 - Transmission is a simple BitTorrent client.
+ It features a very simple, intuitive interface
+ on top on an efficient, cross-platform back-end.
+ This package contains the daemon itself.
+transmission-remote - 2.84-4 - CLI remote interface for transmission.
+transmission-web - 2.84-4 - Webinterface resources for transmission.
+
+# opkg install transmission-web
+Installing transmission-web (2.84-4) to root...
+Downloading http://entware.zyxmon.org/binaries/mipsel/transmission-web_2.84-4_mipselsf.ipk.
+Installing transmission-daemon (2.84-4) to root...
+Downloading http://entware.zyxmon.org/binaries/mipsel/transmission-daemon_2.84-4_mipselsf.ipk.
+...
+```
+
+
 ## Internals
 
 Entware-ng uses OpenWrt buildroot to compile packages. Some of packages came from OpenWrt, others are unique. We sync our sources with OpenWrt feeds and update our own packages approx. once per month, catching bugs and adding some enhancements all other time.
