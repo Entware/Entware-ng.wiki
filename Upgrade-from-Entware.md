@@ -42,7 +42,7 @@ Please keep in mind:
     daemon from Entware, this services will be stopped during upgrade.
 
 * Some of packages may need to be re-configured after upgrade. You may
-    (optionally) backup valuable info from /opt folder before upgrade.
+    (optionally) backup valuable info from `/opt` folder before upgrade.
 
 Upgrade will be continued in 30 seconds. Press 'Ctrl+c' to abort
 ...............................starting upgrade!
