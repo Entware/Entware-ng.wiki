@@ -12,7 +12,7 @@ Entware-arm installation was checked on Tronsmart CX-919 TV stick with Finless R
 
 ## Installation
 
-We need `/opt` folder to be writeable for installing packages and `/bin/sh` symlink for executing shell scripts:
+We need the `/opt` folder to be writeable for installing packages and `/bin/sh` symlink for executing shell scripts:
 ```
 /system/bin/mount -o rw,remount /
 mkdir /opt
@@ -29,7 +29,7 @@ Run installation script:
 ```
 wget -O - http://entware.zyxmon.org/binaries/armv7/installer/entware_install.sh | sh
 ```
-You may add `/opt/bin` and `/opt/sbin` to PATH variable to make console work more comfortable (optional). Make `/data/data/berserker.android.apps.sshdroid/home/.profile` file with following contents:
+You may add `/opt/bin` and `/opt/sbin` to the `PATH` variable to make a console session more comfortable (optional). Make `/data/data/berserker.android.apps.sshdroid/home/.profile` file with the following contents:
 ```
 #!/system/bin/sh
 
@@ -37,7 +37,7 @@ You may add `/opt/bin` and `/opt/sbin` to PATH variable to make console work mor
 ```
 This changes will take effect on next SSH login.
 
-Last thing is optional. You may run Entware-ng services automatically after reboot if custom firmware supports `/etc/init.d` scripts. Put following contents to `/etc/init.d/100-Entware.sh` file:
+You may run Entware-ng services automatically after reboot if custom firmware supports `/etc/init.d` scripts (this is optional too). Put the following contents to `/etc/init.d/100-Entware.sh` file:
 ```
 #!/system/bin/sh
 
