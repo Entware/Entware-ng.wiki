@@ -22,5 +22,5 @@ Please keep in mind:
 
 * Upgrade will abort if you are logged on via ssh/telnetd daemon from Qnapware. This services will be stopped during upgrade.
 * Some of packages may need to be re-configured after upgrade. Qnapware used `/Apps/opt` prefix which is replaced by `/opt` now.
-* You may (optionally) backup valuable info from /opt folder before upgrade.
+* You may (optionally) backup valuable info from `/opt` folder before upgrade.
 
