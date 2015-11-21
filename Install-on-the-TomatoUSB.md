@@ -2,7 +2,7 @@
 
 This how to describes installing Entware-ng for the Tomato open-source router firmware. Originally posted [here](https://gist.github.com/dferg/833aade513965d78b43d).
 
-### Requirements
+## Requirements
 
 * USB stick - 8MB or more in size,
 * USB-capable router running TomatoUSB.
