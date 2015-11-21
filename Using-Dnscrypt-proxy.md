@@ -23,7 +23,7 @@ It will be started after every boot automatically.
 
 ## Using dnscrypt-proxy
 
-Configure client to use DNS resolver <Your device IP>:65053.
+Configure client to use DNS resolver \<Your device IP>:65053.
 
 You may use it in conjunction with dnsmasq from firmware if it's available (optionally):
 ```
