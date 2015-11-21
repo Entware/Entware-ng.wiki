@@ -8,7 +8,9 @@ Dnscrypt-proxy protects DNS requests from spoofing. You can useit if you are sus
 ```
 opkg install dnscrypt-proxy fake-hwclock
 ```
-
+`fake-hwclock` package saves system time on shutdown and restores it on the next boot. This is important for devices without real time clock (RTC). Without `fake-hwclock` device will fall into dead lock:
+* NTP can't resolve server name without working DNS service,
+* DNS service (dnscrypt-proxy) can't start because received certificates are not valid for the current (broken!) system time.
 
 ## Configuration
 
