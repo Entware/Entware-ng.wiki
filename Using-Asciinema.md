@@ -21,7 +21,7 @@ asciinema auth
 and proceeding a link from terminal.
 
 
-## Record screencasts
+## Recording
 
 When you are ready to record, type:
 ```
