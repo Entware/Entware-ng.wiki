@@ -8,19 +8,13 @@ wget -qO - http://entware.zyxmon.org/binaries/other/qnapware-to-entware-ng.sh | 
 
 ## Details 
 
-Script will do following steps:
-
-* Shut down running Qnapware services,
-* Save a list of installed packages and remove them,
-* Deploy new package manager and basic files,
-* Install packages which was previously installed.
+Script will install packages that were previously installed in Qnapware.
 
 
 ## Important notes
 
 Please keep in mind:
 
-* Upgrade will abort if you are logged on via ssh/telnetd daemon from Qnapware. This services will be stopped during upgrade.
-* Some of packages may need to be re-configured after upgrade. Qnapware used `/Apps/opt` prefix which is replaced by `/opt` now.
-* You may (optionally) backup valuable info from `/opt` folder before upgrade.
+* All packages need to be re-configured after upgrade. You can manually transfer config files from Qnapware. Keep in mind that Qnapware binaries used `/Apps/opt` prefix which is replaced by `/opt` now.
+* After transferring and checking configs you can remove Qnapware from QNAP "App Center".
 
