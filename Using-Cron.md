@@ -19,7 +19,7 @@ sed -i 's/root/admin/g' /opt/etc/crontab
 
 ## Using cron
 
-Please, refer to [Vixie's crontab](https://en.wikipedia.org/wiki/Cron#Modern_versions) format to add new jobs to `/opt/etc/crontab`. Cron contains some helper scripts to simplify it's usage. You may put some jobs (shell scripts or symlinks) to this folders:
+Please, refer to [Vixie's crontab](https://en.wikipedia.org/wiki/Cron#Modern_versions) format to add new jobs to `/opt/etc/crontab`. Cron package contains some helper scripts to simplify it's usage. You may put some jobs (shell scripts or symlinks) to this folders:
 ```
 /opt/etc/cron.1min
 /opt/etc/cron.5mins
