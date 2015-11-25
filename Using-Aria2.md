@@ -1,6 +1,6 @@
 ## Introduction
 
-[Aria2](http://aria2.sourceforge.net/) is a lightweight HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink command-line download utility.
+[Aria2](http://aria2.sourceforge.net/) is a lightweight HTTP/HTTPS, FTP/SFTP, BitTorrent, Metalink command-line download utility.
 
 
 ## Requirements
@@ -17,12 +17,13 @@ opkg install aria2
 
 ## Using Aria2
 
-By default, Aria2 is configured to start as a daemon, downloading any content to `/opt/var/aria2/torrents`, listening RPC control port 6800, which can be accessed with `Passw0rd` token. You can change this settings in `/opt/etc/aria2.conf` if necesary
+By default, Aria2 is configured to start as a daemon, download any content to `/opt/var/aria2/torrents`, listen RPC control port 6800, which can be accessed with `Passw0rd` token. You can change this settings in `/opt/etc/aria2.conf` if necessary.
 
-No need to host Aria2 WebUI on device, you may use one of the following WebUI to control downloads, just open it by your favorite browser:
+No need to host Aria2 WebUI on device, you may use one of the following WebUI, just open it by your favorite browser:
 * [Aria2 WebUI by @ziahamza](http://ziahamza.github.io/webui-aria2/)
 * [YAAW WebUI by @binux](http://binux.github.io/yaaw/demo/)
 
+Enter device IP and token in WebUI settings and control download jobs as you wish.
 
 
 ## Links
