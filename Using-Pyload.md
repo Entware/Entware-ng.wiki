@@ -5,7 +5,7 @@
 
 ## Requirements
 
-* It's strongly recommended to use 128MB+ devices. Pyload is written in Python and consumes quite big amount of RAM. The killer feature of pyload is downloading files from share hostings like Megaupload or 4shared.com. Use other download tools if you are don't need it.
+It's strongly recommended to run it on 128MB+ devices. Pyload is written in Python and consumes quite big amount of RAM. The killer feature of pyload is downloading files from share hostings like Megaupload or 4shared.com. Use other download tools if you are don't need it.
 
 
 ## Installation
