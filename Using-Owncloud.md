@@ -37,7 +37,8 @@ php5-mod-zip
 ```
 * Download and unpack ownCloud files:
 ```
-wget -O - http://download.owncloud.org/community/owncloud-8.2.1.tar.bz2 | bzip2 -cd | tar -xvC /opt/share/www/
+wget -O - http://download.owncloud.org/community/owncloud-8.2.1.tar.bz2 | \
+bzip2 -cd | tar -xvC /opt/share/www/
 ```
 * Add following strings at the end of `/opt/etc/lighttpd/lighttpd.conf`:
 ```
