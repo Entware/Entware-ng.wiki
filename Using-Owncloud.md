@@ -5,7 +5,7 @@
 
 ## Requirements
 
-* Ability to open TCP80 port to access ownCloud from internet. 
+* Ability to open TCP81 port to access ownCloud from internet. 
 
 
 ## Installation
