@@ -32,14 +32,12 @@ php5-mod-session \
 php5-mod-simplexml \
 php5-mod-sqlite3 \
 php5-mod-xml \
+php5-mod-xmlwriter \
 php5-mod-zip
 ```
 * Download and unpack ownCloud files:
 ```
-cd /opt/share/www/
-wget http://download.owncloud.org/community/owncloud-5.0.0.tar.bz2
-bzip2 -cd owncloud-5.0.0.tar.bz2 | tar -xv
-rm ./owncloud-5.0.0.tar.bz2
+wget -O - http://download.owncloud.org/community/owncloud-8.2.1.tar.bz2 | bzip2 -cd | tar -xvC /opt/share/www/
 ```
 * Add following strings at the end of `/opt/etc/lighttpd/lighttpd.conf`:
 ```
@@ -82,7 +80,7 @@ memory_limit = 32M
 
 ## Using Owncloud
 
-Open `http://<ip address of device>/owncloud` and create new account. You can access your files via Web interface or [Desktop/Mobile clients](https://owncloud.org/install/#install-clients).
+Open `http://<ip address of device>:81/owncloud` and create new account. You can access your files via Web interface or [Desktop/Mobile clients](https://owncloud.org/install/#install-clients).
 
 
 ## Links
