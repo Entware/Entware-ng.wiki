@@ -32,3 +32,25 @@ wget -qO- http://entware.zyxmon.org/binaries/armv7/include/include.tar.gz | tar 
 ```
 
 Substitute amv7 with (armv5,x86-32,x86-64) appropriate for your feed/architecture.
+
+# Environment
+
+Binaries compiled in Entware _must_ use rpath=/opt/lib and a nonstandard dynamic linker. gcc package comes with /opt/bin/gcc_env.sh script that helps to setup appropriate options for building binaries. For armv7 it is
+
+```
+#!/bin/sh
+export LDFLAGS="-Wl,-rpath=/opt/lib -Wl,--dynamic-linker=/opt/lib/ld-linux.so.3 -L/opt/lib"
+export CFLAGS="-O2 -pipe -march=armv7-a -mtune=cortex-a9 -fno-caller-saves -mfloat-abi=soft "
+```
+
+To setup environment variables for gcc execute
+
+```
+source /opt/bin/gcc_env.sh
+```
+
+or use the flags from /opt/bin/gcc_env.sh manually when building binaries. For example:
+
+```
+gcc $CFLAGS $LDFLAGS helloworld.c -o helloworld
+```
