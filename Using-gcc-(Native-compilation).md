@@ -59,6 +59,7 @@ gcc $CFLAGS $LDFLAGS helloworld.c -o helloworld
 
 Let's illustrate gcc usage to build screen binary. screen depends on libncurses, so install this libarary before building screen (`opkg install libncurses`).
 Suppose we have unpacked screen sources in the current directory.
+
 First run configure script
 
 ```
@@ -66,6 +67,7 @@ First run configure script
 ```
 
 It is important to use `--prefix=/opt` in configuring binaries.
+
 Second: run make
 
 ```
