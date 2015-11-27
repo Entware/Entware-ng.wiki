@@ -35,7 +35,7 @@ Substitute amv7 with (armv5,x86-32,x86-64) appropriate for your feed/architectur
 
 # Environment
 
-Binaries compiled in Entware _must_ use rpath=/opt/lib and a nonstandard dynamic linker. gcc package comes with /opt/bin/gcc_env.sh script that helps to setup appropriate options for building binaries. For armv7 it is
+Binaries compiled in Entware _must_ use `rpath=/opt/lib` and a nonstandard dynamic linker. gcc package comes with `/opt/bin/gcc_env.sh` script that helps to setup appropriate options for building binaries. For armv7 it is
 
 ```
 #!/bin/sh
@@ -53,4 +53,45 @@ or use the flags from /opt/bin/gcc_env.sh manually when building binaries. For e
 
 ```
 gcc $CFLAGS $LDFLAGS helloworld.c -o helloworld
+```
+
+# Example
+
+Let's illustrate gcc usage to build screen binary. screen depends on libncurses, so install this libarary before building screen (`opkg install libncurses`).
+Suppose we have unpacked screen sources in the current directory.
+First run configure script
+
+```
+./configure --prefix=/opt
+```
+
+It is important to use `--prefix=/opt` in configuring binaries.
+Second: run make
+
+```
+make
+```
+
+After make finishes - you can find screen binary in the current directory.
+You can check what shared object it uses:
+
+```
+ldd ./screen
+  libncurses.so.6 => /opt/lib/libncurses.so.6 (0x76eaa000)
+  libcrypt.so.1 => /opt/lib/libcrypt.so.1 (0x76e72000)
+  libgcc_s.so.1 => /opt/lib/libgcc_s.so.1 (0x76e5c000)
+  libc.so.6 => /opt/lib/libc.so.6 (0x76d21000)
+  /opt/lib/ld-linux.so.3 (0x76ef9000)
+```
+It is - ok. It uses shared objects from /opt/lib and /opt/lib/ld-linux.so.3 dynamic-linker.
+You can run and test screen
+
+```
+./htop
+```
+
+Third: You can install it
+
+```
+make install
 ```
