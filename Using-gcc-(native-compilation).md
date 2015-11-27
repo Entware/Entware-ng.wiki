@@ -89,7 +89,7 @@ It is - ok. It uses shared objects from /opt/lib and /opt/lib/ld-linux.so.3 dyna
 You can run and test screen
 
 ```
-./htop
+./screen
 ```
 
 Third: You can install it
