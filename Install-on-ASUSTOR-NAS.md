@@ -6,7 +6,7 @@ There is [apk package](http://forum.asustor.com/viewtopic.php?f=42&t=6710), whic
 * x86-32,
 * x86-64.
 
-If you unsure about your NAS platform, you can find it by typing:
+If you unsure about your NAS platform, you can find it out by typing:
 ```
 uname -m
 ```
