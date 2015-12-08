@@ -29,7 +29,7 @@ Run `rtmpsrv` from the folder you want to save a video:
 ```
 rtmpsrv
 ```
-and start video playback from web browser. You'll not see any video in web browser because it will be intercepted by router, but you'll see how `rtmpsrv` will start `rtmpdump` from console. Don't close console window while grabbing, be patient, it may take a long time to finish. 
+and start video playback from web browser. You'll not see any video in web browser because it will be intercepted by router, but you'll see how `rtmpsrv` will start `rtmpdump` from console. Don't close it while grabbing in progress. Please, be patient, it may take a long time to finish. 
 
 
 ## Links
