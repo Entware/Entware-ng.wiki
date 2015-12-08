@@ -5,7 +5,7 @@ You can grab [RTMP](https://en.wikipedia.org/wiki/Real_Time_Messaging_Protocol) 
 
 ## Requirements
 
-RTMP streams can be intercepted on routers only, where it passed from Internet to some local client, so there is no sense to try it on NAS or other device. 
+RTMP streams can be intercepted on a routers only, where it passed from Internet to some local client, so there is no sense to try it on NAS or other device. 
 
 
 ## Installation
