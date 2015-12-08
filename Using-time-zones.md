@@ -14,6 +14,7 @@ Just put local zone name to `/opt/etc/TZ`.
 ```
 echo UCT-8 > /opt/etc/TZ
 ```
+There is the other ways to set up time zone on MIPS devices, like `TZ` variable or linking `/opt/etc/TZ` with full time zone file from zoneinfo*, but this is the simplest one.
 
 
 ## Using time zones on ARM and x86 devices
