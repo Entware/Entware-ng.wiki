@@ -1,6 +1,6 @@
 ## Introduction
 
-If some of Entware-ng daemons uses GMT time zone instead of local time, you may fix it by following this manual.
+If some of Entware-ng daemons uses GMT time instead of local time, you may fix it by following this manual.
 
 
 ## Requirements
@@ -10,7 +10,7 @@ For ARM/x86 devices only: you should have write access to `/etc`.
 
 ## Using time zones on MIPS devices
 
-Just put local time zone name to `/opt/etc/TZ`. 
+Just put local zone name to `/opt/etc/TZ`. 
 ```
 echo UCT-8 > /opt/etc/TZ
 ```
@@ -26,7 +26,7 @@ Install desired one:
 ```
 opkg install zoneinfo-europe
 ```
-Create a `/opt/etc/TZ` symlink to chosen time zone file:
+Create `/opt/etc/TZ` symlink to chosen time zone:
 ```
 ln -sf /opt/share/zoneinfo/Europe/Moscow  /etc/localtime 
 ```
