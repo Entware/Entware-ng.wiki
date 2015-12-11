@@ -20,7 +20,7 @@ cd Entware-ng
 
 ...by copying buildroot config file from `configs` folder. Example below uses MIPS platform config:
 ```
-cp ./configs/mipselsf.config .config
+cp configs/mipselsf.config .config
 ```
 
 ### Rebuild repo
