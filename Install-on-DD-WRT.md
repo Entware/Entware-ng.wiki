@@ -18,9 +18,9 @@ After you save and apply settings the disk will now show up in the OS. At this p
 Attach USB storage, Open telnet/ssh console and type following command.
 * On ARM devices:
 ```
-wget -O - http://entware.zyxmon.org/binaries/armv7/installer/entware_install.sh | sh
+wget -O - http://pkg.entware.net/binaries/armv7/installer/entware_install.sh | sh
 ```
 * On MIPS devices:
 ```
-wget -O - http://entware.zyxmon.org/binaries/mipsel/installer/installer.sh | sh
+wget -O - http://pkg.entware.net/binaries/mipsel/installer/installer.sh | sh
 ``` 
