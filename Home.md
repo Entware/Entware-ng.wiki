@@ -27,7 +27,7 @@ See `Upgrade from...` from right column if you've got working Entware, Entware-a
 Entware-ng uses OPKG package manager, detailed help can be found [here](https://wiki.openwrt.org/doc/techref/opkg). Lets find transmission packages and install it's Web UI with dependencies, just for example:
 ```
 # opkg update
-Downloading http://entware.zyxmon.org/binaries/mipsel/Packages.gz.
+Downloading http://pkg.entware.net/binaries/mipsel/Packages.gz.
 Updated list of available packages in /opt/var/opkg-lists/entware-ng.
 
 # opkg list transmission*
@@ -41,9 +41,9 @@ transmission-web - 2.84-4 - Webinterface resources for transmission.
 
 # opkg install transmission-web
 Installing transmission-web (2.84-4) to root...
-Downloading http://entware.zyxmon.org/binaries/mipsel/transmission-web_2.84-4_mipselsf.ipk.
+Downloading http://pkg.entware.net/binaries/mipsel/transmission-web_2.84-4_mipselsf.ipk.
 Installing transmission-daemon (2.84-4) to root...
-Downloading http://entware.zyxmon.org/binaries/mipsel/transmission-daemon_2.84-4_mipselsf.ipk.
+Downloading http://pkg.entware.net/binaries/mipsel/transmission-daemon_2.84-4_mipselsf.ipk.
 ...
 ```
 See `Using...` articles from right column to find out some use cases.
