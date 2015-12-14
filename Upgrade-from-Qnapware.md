@@ -2,7 +2,7 @@
 
 You can upgrade existing [Qnapware](https://github.com/zyxmon/qnapware) packages by running upgrade script.
 ```
-wget -qO - http://entware.zyxmon.org/binaries/other/qnapware-to-entware-ng.sh | sh
+wget -qO - http://pkg.entware.net/binaries/other/qnapware-to-entware-ng.sh | sh
 ```
 
 
