@@ -3,7 +3,7 @@
 You can upgrade existing Entware packages by running upgrade script.
 
 ```
-wget -qO - http://entware.zyxmon.org/binaries/mipsel/installer/upgrade.sh | sh
+wget -qO - http://pkg.entware.net/binaries/mipsel/installer/upgrade.sh | sh
 ```
 
 ## Details 
@@ -30,7 +30,7 @@ Please keep in mind:
 
 Here is console log while running upgrade.
 ```
-admin@RT-N66U-63D0:/tmp/mnt/OPT# wget -qO - http://entware.zyxmon.org/binaries/mipsel/installer/upgrade.sh | sh
+admin@RT-N66U-63D0:/tmp/mnt/OPT# wget -qO - http://pkg.entware.net/binaries/mipsel/installer/upgrade.sh | sh
 This script will upgrade existing Entware packages to Entware-ng.
 Please keep in mind:
 
@@ -69,20 +69,20 @@ Downloading /opt/etc/profile... success!
 Downloading /opt/etc/init.d/rc.func... success!
 Downloading /opt/etc/init.d/rc.unslung... success!
 [4/4] Installing new versions of packages...
-Downloading http://entware.zyxmon.org/binaries/mipsel/Packages.gz.
+Downloading http://pkg.entware.net/binaries/mipsel/Packages.gz.
 Updated list of available packages in /opt/var/opkg-lists/entware-ng.
 No packages removed.
 Installing ldconfig (1.0.8-1) to root...
-Downloading http://entware.zyxmon.org/binaries/mipsel/ldconfig_1.0.8-1_mipselsf.ipk.
+Downloading http://pkg.entware.net/binaries/mipsel/ldconfig_1.0.8-1_mipselsf.ipk.
 Installing findutils (4.5.14-1) to root...
-Downloading http://entware.zyxmon.org/binaries/mipsel/findutils_4.5.14-1_mipselsf.ipk.
+Downloading http://pkg.entware.net/binaries/mipsel/findutils_4.5.14-1_mipselsf.ipk.
 Installing libc (1.0.8-1) to root...
-Downloading http://entware.zyxmon.org/binaries/mipsel/libc_1.0.8-1_mipselsf.ipk.
+Downloading http://pkg.entware.net/binaries/mipsel/libc_1.0.8-1_mipselsf.ipk.
 ...
 Installing lighttpd (1.4.37-1) to root...
-Downloading http://entware.zyxmon.org/binaries/mipsel/lighttpd_1.4.37-1_mipselsf.ipk.
+Downloading http://pkg.entware.net/binaries/mipsel/lighttpd_1.4.37-1_mipselsf.ipk.
 Installing mc (4.8.14-1.3) to root...
-Downloading http://entware.zyxmon.org/binaries/mipsel/mc_4.8.14-1.3_mipselsf.ipk.
+Downloading http://pkg.entware.net/binaries/mipsel/mc_4.8.14-1.3_mipselsf.ipk.
 Package terminfo (6.0-1) installed in root is up to date.
 Unknown package 'uclibc-opt'.
 Package zlib (1.2.8-1) installed in root is up to date.
