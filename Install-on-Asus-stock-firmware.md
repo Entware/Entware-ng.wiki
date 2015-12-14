@@ -34,9 +34,9 @@ reboot
 After reboot, Open telnet/ssh console and type following command.
 * On ARM devices (RT-AC68U, RT-AC56U, RT-AC87U, RT-AC3200, RT-AC88U, RT-AC3100, RT-AC5300, e.t.c):
 ```
-wget -O - http://entware.zyxmon.org/binaries/armv7/installer/entware_install.sh | sh
+wget -O - http://pkg.entware.net/binaries/armv7/installer/entware_install.sh | sh
 ```
 * On MIPS devices (RT-N66U, RT-AC66U, RT-N16, e.t.c):
 ```
-wget -O - http://entware.zyxmon.org/binaries/mipsel/installer/installer.sh | sh
+wget -O - http://pkg.entware.net/binaries/mipsel/installer/installer.sh | sh
 ``` 
