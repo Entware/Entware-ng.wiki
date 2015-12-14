@@ -2,7 +2,7 @@
 
 You can upgrade existing [Entware-arm](https://github.com/zyxmon/entware-arm) packages by running upgrade script.
 ```
-wget -qO - http://entware.zyxmon.org/binaries/other/entware.armv7-upgrade.sh | sh
+wget -qO - http://pkg.entware.net/binaries/other/entware.armv7-upgrade.sh | sh
 ```
 
 
