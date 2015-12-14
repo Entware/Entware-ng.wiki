@@ -49,7 +49,7 @@ flashfs save && flashfs commit && flashfs enable && reboot
 
 After reboot, Open telnet/ssh console and type:
 ```
-wget -O - http://entware.zyxmon.org/binaries/mipsel/installer/installer.sh | sh
+wget -O - http://pkg.entware.net/binaries/mipsel/installer/installer.sh | sh
 ```
 
 Please visit [wl500g forums](http://wl500g.info/showthread.php?10307&p=60931#post60931) for more detailed info.
