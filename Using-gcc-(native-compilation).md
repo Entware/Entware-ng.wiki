@@ -28,7 +28,7 @@ There are no *dev packages in Entware (as it comes from Openwrt). include files 
 Here is a command to download and unpack headers form armv7
 
 ```
-wget -qO- http://entware.zyxmon.org/binaries/armv7/include/include.tar.gz | tar xvz -C /opt/include
+wget -qO- http://pkg.entware.net/binaries/armv7/include/include.tar.gz | tar xvz -C /opt/include
 ```
 
 Substitute amv7 with (armv5,x86-32,x86-64) appropriate for your feed/architecture.
