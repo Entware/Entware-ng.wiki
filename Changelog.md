@@ -1,6 +1,6 @@
 Here is a list of upgraded packages, the new ones are highlighted by hyper link.  
 
-### December, 2015, first decade
+### December, 2015
 ***
 
 * 3proxy 0.7.1.3-1,
