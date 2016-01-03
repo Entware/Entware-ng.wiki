@@ -73,6 +73,13 @@ Replace the /dev/sdb1 below with the path to your newly created partition.
 
     mkfs.ext3 -L ENTWARE /dev/sdb1
 
+### Mount the /opt partition
+
+Mount the newly created partition as /opt. The installer in the next step will need /opt mounted.
+
+    echo "LABEL=ENTWARE /opt ext3 rw,noatime 1 1" >> /etc/fstab
+    mount /opt
+
 ## Perform the entware install
 
 After reboot, Open telnet/ssh console and type following command.
