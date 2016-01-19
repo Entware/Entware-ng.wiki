@@ -1,6 +1,6 @@
 ### Install Dependancies
 
-Entware-ng uses OpenWrt Buildroot, please [install it's dependencies](http://wiki.openwrt.org/doc/howto/buildroot.exigence#install_procedure_on_linux) first.
+Entware-ng uses OpenWrt Buildroot, please [install its dependencies](http://wiki.openwrt.org/doc/howto/buildroot.exigence#install_procedure_on_linux) first.
 
 ### Clone repo
 
