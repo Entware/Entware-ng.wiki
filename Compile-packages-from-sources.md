@@ -16,7 +16,7 @@ cd Entware-ng
 ./scripts/feeds install -a
 ```
 
-### Pick a supported platform
+### Pick up one of supported platform
 
 ...by copying buildroot config file from `configs` folder. Example below uses MIPS platform config:
 ```
