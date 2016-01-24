@@ -1,6 +1,8 @@
 ## Introduction
 
-Entware-ng can be installed using QPKG system. Download [this package](http://pkg.entware.net/binaries/other/Entware-ng_0.96.qpkg) and install it from App Center. Please remove Optware if it was installed. Entware cannot be used simultaneously with Optware.
+Entware-ng can be installed using QPKG system. Please remove Optware if it is currently installed. Entware cannot be used simultaneously with Optware.
+
+Download [this package](http://pkg.entware.net/binaries/other/Entware-ng_0.96.qpkg), then start App Center in the QNAP admin interface.  Press the button labeled "Install Manually" (currently near the top-right corner of the window) and follow the instructions to install the package.
 
 This package will autodetect NAS platform and deploy appropriate Entware binaries. Following platforms are supported:
 * armv5 (x19),
