@@ -1,13 +1,13 @@
 #Prerequisites
 Before you start to install perl modules please install
 
-1. gcc - follow this instruction: [[Using-gcc-(native-compilation)|Using-gcc-(native-compilation)]]. You do not need to assign any special environment variables by running `/opt/bin/gcc_env.sh`, all needed flags will be used automatically by perl.
+1. gcc - follow instructions here: [[Using-gcc-(native-compilation)|Using-gcc-(native-compilation)]]. You do not need to assign any special environment variables by running `/opt/bin/gcc_env.sh`, all needed flags will be used automatically by perl.
 
 2. All perlbase modules. Use the command `opkg list | grep perlbase- | sed 's/ - .*//' | xargs opkg install`
 
 3. perl-dev package with headers `opkg install perldev`.
 
-4. perl tests packages `opkg install perl-test-warn` and `opkg install perl-test-harness --force-overwrite` - please use --force-ovewrite flag. The last package has the same files as one of perlbase packages.
+4. perl tests packages `opkg install perl-test-warn` and `opkg install perl-test-harness --force-overwrite` - please use --force-ovewrite flag. The last package has same files in common with one of perlbase packages.
 
 5. make: `opkg install make`
 
@@ -33,7 +33,7 @@ Appending installation info to /opt/lib/perl5/5.22/perllocal.pod
 This method can be used for other perl modules.
 
 #Using CPAN
-CPAN system can create a huge chache in your home dir. If your home directory is in RAM create any folder on storage and use it as HOME. Start CPAN with `HOME=<your folder for cache> perl -MCPAN -e shell`:
+CPAN system can create a huge cache in your home dir. If your home directory is in RAM create any folder on storage and use it as HOME. Start CPAN with `HOME=<your folder for cache> perl -MCPAN -e shell`:
 
 ```
 CPAN.pm requires configuration, but most of it can be done automatically.
@@ -56,7 +56,7 @@ Enter 'h' for help.
 cpan[1]> 
 ```
 
-First install HTTP::Date by entering `install HTTP::Date`. It is needed for other installations. After this you can install other modules. All dependent modules will be installed. All C extensions compiled, tests will be run. For example `install DBD::SQLite` runs 3000+ tests that take some time:
+First install HTTP::Date by entering `install HTTP::Date`. It is needed for other installations. After this you can install other modules. All dependent modules will be installed. All C extensions compiled, tests will be run. For example `install DBD::SQLite` runs 3000+ tests that takes some time:
 
 ```
 install DBD::SQLite
