@@ -5,9 +5,9 @@ Before you start to install perl modules please install
 
 2. All perlbase modules. Use the command `opkg list | grep perlbase- | sed 's/ - .*//' | xargs opkg install`
 
-3. perl-dev package with headers 'opkg install perldev`
+3. perl-dev package with headers `opkg install perldev`.
 
-4. perl tests packages `opkg install perl-test-warn` and `opkg install perl-test-harness --force-overwrite` - please use --force-ovewrite flag. The las package has the same files as on of perlbase packages.
+4. perl tests packages `opkg install perl-test-warn` and `opkg install perl-test-harness --force-overwrite` - please use --force-ovewrite flag. The last package has the same files as one of perlbase packages.
 
 5. make: `opkg install make`
 
