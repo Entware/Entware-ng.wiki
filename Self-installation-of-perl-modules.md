@@ -1,9 +1,14 @@
 #Prerequisites
 Before you start to install perl modules please install
+
 1. gcc - follow this instruction: [[Using-gcc-(native-compilation)|Using-gcc-(native-compilation)]]. You do not need to assign any special environment variables by running `/opt/bin/gcc_env.sh`, all needed flags will be used automatically by perl.
+
 2. All perlbase modules. Use the command `opkg list | grep perlbase- | sed 's/ - .*//' | xargs opkg install`
+
 3. perl-dev package with headers 'opkg install perldev`
+
 4. perl tests packages `opkg install perl-test-warn` and `opkg install perl-test-harness --force-overwrite` - please use --force-ovewrite flag. The las package has the same files as on of perlbase packages.
+
 5. make: `opkg install make`
 
 #Manual installation.
@@ -28,11 +33,9 @@ Appending installation info to /opt/lib/perl5/5.22/perllocal.pod
 This method can be used for other perl modules.
 
 #Using CPAN
-CPAN system can create a huge chache in your home dir. If your home directory is in RAM. Create any folder on storage and use it as HOME. Start CPAN with
+CPAN system can create a huge chache in your home dir. If your home directory is in RAM. Create any folder on storage and use it as HOME. Start CPAN with `HOME=<your folder for cache> perl -MCPAN -e shell`:
 
 ```
-HOME=<your folder for cache> perl -MCPAN -e shell
-
 CPAN.pm requires configuration, but most of it can be done automatically.
 If you answer 'no' below, you will enter an interactive dialog for each
 configuration option instead.
