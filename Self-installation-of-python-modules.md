@@ -82,20 +82,6 @@ creating build/temp.linux-armv5tel-2.7
 creating build/temp.linux-armv5tel-2.7/c
 arm-openwrt-linux-gnueabi-gcc -fno-strict-aliasing -O2 -pipe -march=armv5te -mtune=xscale -fno-caller-saves -fhonour-copts -Wno-error=unused-but-set-variable -Wno-error=unused-result -mfloat-abi=soft -DNDEBUG -fno-inline -DNDEBUG -O2 -pipe -march=armv5te -mtune=xscale -fno-caller-saves -fhonour-copts -Wno-error=unused-but-set-variable -Wno-error=unused-result -mfloat-abi=soft -fPIC -DUSE__THREAD -I/usr/include/ffi -I/usr/include/libffi -I/opt/include/python2.7 -c c/_cffi_backend.c -o build/temp.linux-armv5tel-2.7/c/_cffi_backend.o
 arm-openwrt-linux-gnueabi-gcc -shared -L/media/ware2/Entware-ng.2016.02/staging_dir/target-arm_xscale_glibc-2.22_eabi/opt/lib -L/media/ware2/Entware-ng.2016.02/staging_dir/target-arm_xscale_glibc-2.22_eabi/lib -Wl,-rpath,/opt/lib -Wl,-rpath-link=/media/ware2/Entware-ng.2016.02/staging_dir/target-arm_xscale_glibc-2.22_eabi/opt/lib -Wl,--dynamic-linker=/opt/lib/ld-linux.so.3 -L/media/ware2/Entware-ng.2016.02/staging_dir/toolchain-arm_xscale_gcc-4.8.5_glibc-2.22_eabi/usr/lib -L/media/ware2/Entware-ng.2016.02/staging_dir/toolchain-arm_xscale_gcc-4.8.5_glibc-2.22_eabi/lib -L/media/ware2/Entware-ng.2016.02/build_dir/target-arm_xscale_glibc-2.22_eabi/Python-2.7.11 build/temp.linux-armv5tel-2.7/c/_cffi_backend.o -L/opt/lib -l:libffi.so.6 -lpython2.7 -o build/lib.linux-armv5tel-2.7/_cffi_backend.so
-[/share/HDA_DATA/Public/test-modules/python/cffi-1.5.0] # python setup.py install
-running install
-running bdist_egg
-running egg_info
-writing requirements to cffi.egg-info/requires.txt
-writing cffi.egg-info/PKG-INFO
-writing top-level names to cffi.egg-info/top_level.txt
-writing dependency_links to cffi.egg-info/dependency_links.txt
-writing entry points to cffi.egg-info/entry_points.txt
-reading manifest file 'cffi.egg-info/SOURCES.txt'
-reading manifest template 'MANIFEST.in'
-writing manifest file 'cffi.egg-info/SOURCES.txt'
-installing library code to build/bdist.linux-armv5tel/egg
-running install_lib
 .....
 ```
 
