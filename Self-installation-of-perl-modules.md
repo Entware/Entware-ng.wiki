@@ -33,7 +33,7 @@ Appending installation info to /opt/lib/perl5/5.22/perllocal.pod
 This method can be used for other perl modules.
 
 #Using CPAN
-CPAN system can create a huge chache in your home dir. If your home directory is in RAM. Create any folder on storage and use it as HOME. Start CPAN with `HOME=<your folder for cache> perl -MCPAN -e shell`:
+CPAN system can create a huge chache in your home dir. If your home directory is in RAM create any folder on storage and use it as HOME. Start CPAN with `HOME=<your folder for cache> perl -MCPAN -e shell`:
 
 ```
 CPAN.pm requires configuration, but most of it can be done automatically.
