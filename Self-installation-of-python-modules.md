@@ -1,7 +1,7 @@
 #Using pip
-To install python modules that are not in repository install gcc as described in [[Using-gcc-(native-compilation)|Using-gcc-(native-compilation)]], install python-pip package `opkg install python-pip`. You do not need to assign any special environment variables by running `/opt/bin/gcc_env.sh`, all needed flags will be used automatically by python. If your Python modyle has C extension that depends on some library, install this library with opkg before module building.
+To install python modules that are not in repository install gcc as described in [[Using-gcc-(native-compilation)|Using-gcc-(native-compilation)]], install python-pip package `opkg install python-pip`. You do not need to assign any special environment variables by running `/opt/bin/gcc_env.sh`, all needed flags will be used automatically by python. If your Python module has C extension that depends on some library, install this library with opkg before python module building.
 
-If your home directory point to ram (tmpfs), create a directory on your storage. pip creates big caches and will fill you ram quickly. To install a python modyle simply run `HOME=<storage directory> python pip install <module-name>:
+If your home directory point to ram (tmpfs), create a directory on your storage. pip creates big caches and will fill you ram quickly. To install a python module simply run `HOME=<storage directory> python pip install <module-name>`:
 
 
 ```
@@ -14,7 +14,7 @@ Installing collected packages: regex
 Successfully installed regex-2016.1.10
 ```
 
-pip will automatically download all dependent python packages and compile C extensions, if any:
+pip will automatically download all dependent python modules and compile C extensions, if any:
 
 ```
 # HOME=/share/HDA_DATA/Public/test-modules/python pip show -f regex
@@ -47,7 +47,7 @@ Files:
 _regex.so file here was compiled automatically by pip.
 
 #Using Python
-Sometimes yoy will encounter some errors during compilation. For example when you use pip to install cffi the libffi library will not be found.  Entware (Openwrt in fact) does not installs libffi.so symlink in /opt/lib. There is a file libffi.so.6 there. You can create missing link manually or fix the installation files. This can be done as follows. First download cffi archive and unpack to some directory. Examination shows that setup.py has a line `libraries = ['ffi']` with missing libary. Edit it, and change to `libraries = [':libffi.so.6']`. Now run `python setyp.py build`:
+Sometimes you may encounter some errors during compilation. For example when you use pip to install cffi the libffi library will not be found.  Entware (Openwrt in fact) does not install libffi.so symlink in /opt/lib. There is only file libffi.so.6 there. You can create missing link manually or fix the installation files. This can be done as follows. First download cffi archive and unpack to some directory. Examination shows that setup.py has a line `libraries = ['ffi']` with the missing libary. Edit it, and change to `libraries = [':libffi.so.6']`. Now run `python setyp.py build`:
 
 ```
 # python setup.py build
@@ -96,16 +96,6 @@ reading manifest template 'MANIFEST.in'
 writing manifest file 'cffi.egg-info/SOURCES.txt'
 installing library code to build/bdist.linux-armv5tel/egg
 running install_lib
-running build_py
-warning: build_py: byte-compiling is disabled, skipping.
-
-running build_ext
-creating build/bdist.linux-armv5tel
-creating build/bdist.linux-armv5tel/egg
-creating build/bdist.linux-armv5tel/egg/cffi
-copying build/lib.linux-armv5tel-2.7/cffi/__init__.py -> build/bdist.linux-armv5tel/egg/cffi
-copying build/lib.linux-armv5tel-2.7/cffi/_embedding.h -> build/bdist.linux-armv5tel/egg/cffi
-copying build/lib.linux-armv5tel-2.7/cffi/backend_ctypes.py -> build/bdist.linux-armv5tel/egg/cffi
 .....
 ```
 
