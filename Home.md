@@ -54,7 +54,7 @@ See `Using...` articles from right column to find out some use cases.
 Entware-ng uses OpenWrt buildroot to compile packages. Some of packages came from OpenWrt, others are unique. We sync our sources with OpenWrt feeds and update our own packages approx. once per month, catching bugs and adding some enhancements all other time.
 
 Some information about toolchains:
-* MIPS feed uses GCC 4.8.5, uClibc-ng 1.0.12 and kernel 2.6.22.19 slightly modified in wl500g project,
+* MIPS feed uses GCC 4.8.5, uClibc-ng 1.0.12 and kernel 2.6.22.19 slightly modified in [wl500g project](https://github.com/wl500g/wl500g),
 * ARMv7 feed uses GCC 4.8.5, Glibc 2.22 and vanilla 2.6.36 LTS kernel,
 * ARMv5, x86, x64 feeds are on GCC 4.8.5, Glibc 2.22 and vanilla 2.6.32 LTS kernel.
 
