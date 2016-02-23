@@ -19,7 +19,7 @@ opkg install bash ca-certificates coreutils-mktemp curl grep nginx openssl-util
 Download helper script to get/renew Let's Encrypt certificates:
 ```
 cd /opt/etc/nginx
-curl --insecure https://raw.githubusercontent.com/lukas2511/letsencrypt.sh/master/letsencrypt.sh > letsencrypt.sh
+curl -O https://raw.githubusercontent.com/lukas2511/letsencrypt.sh/master/letsencrypt.sh
 ```
 Edit two sections at `/opt/etc/nginx/nginx.conf`:
 * in `server` section:
@@ -108,7 +108,7 @@ and make it executable:
 ```
 chmod +x /opt/etc/cron.monthly/renew_certs.sh
 ```
-Don't forget to start `cron`:
+Don't forget to start cron:
 ```
 /opt/etc/init.d/S10cron
 ```
