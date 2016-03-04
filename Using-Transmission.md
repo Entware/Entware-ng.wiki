@@ -64,7 +64,7 @@ Add following strings to `/opt/etc/transmission/settings.json`:
 "script-torrent-added-enabled": true,
 "script-torrent-added-filename": "/opt/etc/transmission/tr_added.sh",
 ```
-Make new `/opt/etc/transmission/tr_added.sh` with this content:
+Make new script `/opt/etc/transmission/tr_added.sh` with this content:
 ```
 #!/bin/sh
 
