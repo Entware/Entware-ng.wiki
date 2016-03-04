@@ -83,8 +83,7 @@ if [ -z "$announce_list" ] ; then
     exit 1
 fi
 
-for tracker in $(wget -qO - ${base_url}/${announce_list})
-do
+for tracker in $(wget -qO - ${base_url}/${announce_list}) ; do
   logger -t $(basename $0) "Adding ${tracker} to $TR_TORRENT_NAME"
   transmission-remote -t $TR_TORRENT_HASH -td ${tracker}
 done
