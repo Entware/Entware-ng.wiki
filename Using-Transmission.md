@@ -55,7 +55,7 @@ http://<Your device IP>:9091/transmission
 ```
 
 ## Adding more trackers
-Since 2.90, we've implemented a script execution right after torrent started. Script below will help to add more trackers to every new torrent, it can be handy when there's no peers on main tracker. Stop transmission:
+Since 2.90, we've implemented a script execution right after torrent added. Script below will help to add more trackers to every new torrent, it can be handy when there's no peers on main tracker. Stop transmission:
 ```
 /opt/etc/init.d/S88transmission stop
 ```
