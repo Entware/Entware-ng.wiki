@@ -59,7 +59,7 @@ Since 2.90, we've implemented a script execution right after torrent started. Sc
 ```
 /opt/etc/init.d/S88transmission stop
 ```
-Add following strings to `/opt/etc/transmission/settings.json':
+Add following strings to `/opt/etc/transmission/settings.json`:
 ```
 "script-torrent-added-enabled": true,
 "script-torrent-added-filename": "/opt/etc/transmission/tr_added.sh",
