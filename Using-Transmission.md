@@ -71,7 +71,7 @@ Make new `/opt/etc/transmission/tr_added.sh` with this content:
 base_url='http://torrentz.eu'
 pattern='announcelist_[0-9]+'
 
-if [ -z "$logger -t $(basename $0) " ] ; then
+if [ -z "$TR_TORRENT_HASH" ] ; then
     echo 'This script should be called from transmission-daemon.'
     exit 1
 fi
@@ -83,9 +83,9 @@ if [ -z "$announce_list" ] ; then
     exit 1
 fi
 
-for tracker in $(curl -s ${base_url}/${announce_list})
+for tracker in $(wget -qO - ${base_url}/${announce_list})
 do
-  logger logger -t $(basename $0) "Adding ${tracker} to torrent $TR_TORRENT_HASH"
+  logger -t $(basename $0) "Adding ${tracker} to torrent $TR_TORRENT_HASH"
   transmission-remote -t $TR_TORRENT_HASH -td ${tracker}
 done
 ```
