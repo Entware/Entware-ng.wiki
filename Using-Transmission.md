@@ -54,6 +54,48 @@ Access it through
 http://<Your device IP>:9091/transmission 
 ```
 
+## Adding more trackers
+Since 2.90, we've implemented a script execution right after torrent started. Script below will help to add trackers to new torrents, it can be handy when there's no peers on main tracker. Stop transmission:
+```
+/opt/etc/init.d/S88transmission stop
+```
+Add following strings to `/opt/etc/transmission/settings.json':
+```
+"script-torrent-added-enabled": true,
+"script-torrent-added-filename": "/opt/etc/transmission/tr_added.sh",
+```
+Make new `/opt/etc/transmission/tr_added.sh` with this content:
+```
+#!/bin/sh
+
+base_url='http://torrentz.eu'
+pattern='announcelist_[0-9]+'
+
+if [ -z "$logger -t $(basename $0) " ] ; then
+    echo 'This script should be called from transmission-daemon.'
+    exit 1
+fi
+
+announce_list=`curl -s ${base_url}/$TR_TORRENT_HASH | grep -Eo "${pattern}"`
+
+if [ -z "$announce_list" ] ; then
+    logger -t $(basename $0) 'No additional trackers found, sorry.'
+    exit 1
+fi
+
+for tracker in $(curl -s ${base_url}/${announce_list})
+do
+  logger logger -t $(basename $0) "Adding ${tracker} to torrent $TR_TORRENT_HASH"
+  transmission-remote -t $TR_TORRENT_HASH -td ${tracker}
+done
+```
+Make it executable and start transmission again:
+```
+chmod +x /opt/etc/transmission/tr_added.sh
+/opt/etc/init.d/S88transmission start
+```
+Check syslog after adding new torrent too see what trackers was added.
+
 ## Links
 
 * Trasmission project - http://www.transmissionbt.com/
