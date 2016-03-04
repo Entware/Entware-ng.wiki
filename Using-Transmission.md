@@ -76,7 +76,7 @@ if [ -z "$TR_TORRENT_HASH" ] ; then
     exit 1
 fi
 
-announce_list=`curl -s ${base_url}/$TR_TORRENT_HASH | grep -Eo "${pattern}"`
+announce_list=`wget -qO - ${base_url}/$TR_TORRENT_HASH | grep -Eo "${pattern}"`
 
 if [ -z "$announce_list" ] ; then
     logger -t $(basename $0) 'No additional trackers found, sorry.'
