@@ -79,13 +79,13 @@ fi
 announce_list=`wget -qO - ${base_url}/$TR_TORRENT_HASH | grep -Eo "${pattern}"`
 
 if [ -z "$announce_list" ] ; then
-    logger -t $(basename $0) 'No additional trackers found, sorry.'
+    logger -t $(basename $0) "No additional trackers found for $TR_TORRENT_NAME, sorry."
     exit 1
 fi
 
 for tracker in $(wget -qO - ${base_url}/${announce_list})
 do
-  logger -t $(basename $0) "Adding ${tracker} to torrent $TR_TORRENT_HASH"
+  logger -t $(basename $0) "Adding ${tracker} to $TR_TORRENT_NAME"
   transmission-remote -t $TR_TORRENT_HASH -td ${tracker}
 done
 ```
