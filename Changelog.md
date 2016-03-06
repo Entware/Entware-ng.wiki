@@ -59,7 +59,7 @@ Here is a list of upgraded packages, the new ones are highlighted by hyper link.
 * znc 1.6.2-1,
 * zoneinfo 2016a-1.
 
-### January, 2016 (first decade)
+### January, 2016
 ***
 
 Some tools for native compilation added for non-mipsel targets.
