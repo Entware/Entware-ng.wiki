@@ -7,7 +7,7 @@ This How-To helps to configure A+ SSL protected web server, using [nginx](http:/
 ## Requirements
 
 * You need domain name (**my.domain.ru** as example below) which is resolved to router IP address,
-* You need TCP80 и TCP443 ports open on router.
+* You need TCP80 and TCP443 ports open on router.
 
 
 ## Installation
