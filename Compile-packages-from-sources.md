@@ -12,8 +12,7 @@ cd Entware-ng
 ### Update package feeds
 
 ```
-./scripts/feeds update
-./scripts/feeds install -a
+make package/symlinks
 ```
 
 ### Pick up one of supported platform
