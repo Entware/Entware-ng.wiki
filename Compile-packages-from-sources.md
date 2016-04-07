@@ -51,5 +51,5 @@ make toolchain/install
 make target/compile
 make package/compile
 ```
-This can be useful if do not need to build all packages. Replace the last command with the command to build the package you need.
+This can be also used in case you do not need to build all packages. Replace the last command with the command to build the package you need.
  
