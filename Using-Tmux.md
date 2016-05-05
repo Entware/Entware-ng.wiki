@@ -36,36 +36,36 @@ kill session:
 
     tmux kill-session -t myname
 
-In tmux, hit the prefix `ctrl+b` (my modified prefix is ctrl+a) and then:
+In tmux, hit the prefix <kbd>ctrl</kbd>+<kbd>b</kbd> (my modified prefix is <kbd>ctrl</kbd>+<kbd>a</kbd>) and then:
 
 * Sessions
 
-    :new<CR>  new session
-    s  list sessions
-    $  name session
+    `:new`+<kbd>enter</kbd>  new session  
+    <kbd>s</kbd>  list sessions  
+    <kbd>$</kbd>  name session  
 
 * Windows (tabs)
 
-    c  new window
-    w  list windows
-    f  find window
-    ,  name window
-    &  kill window
+    <kbd>c</kbd>  new window  
+    <kbd>w</kbd>  list windows  
+    <kbd>f</kbd>  find window  
+    <kbd>,</kbd>  name window  
+    <kbd>&</kbd>  kill window  
 
 * Panes (splits)
 
-    %  horizontal split
-    "  vertical split
+    <kbd>%</kbd>  horizontal split  
+    <kbd>"</kbd>  vertical split  
     
-    o  swap panes
-    q  show pane numbers
-    x  kill pane
-    +  break pane into window (e.g. to select text by mouse to copy)
-    -  restore pane from window
-    ⍽  space - toggle between layouts
-    PREFIX q (Show pane numbers, when the numbers show up type the key to goto that pane)
-    PREFIX { (Move the current pane left)
-    PREFIX } (Move the current pane right)
+    <kbd>o</kbd>  swap panes  
+    <kbd>q</kbd>  show pane numbers  
+    <kbd>x</kbd>  kill pane  
+    <kbd>+</kbd>  break pane into window (e.g. to select text by mouse to copy)  
+    <kbd>-</kbd>  restore pane from window  
+    <kbd>space</kbd>  toggle between layouts  
+    PREFIX <kbd>q</kbd> (Show pane numbers, when the numbers show up type the key to goto that pane)  
+    PREFIX <kbd>{</kbd> (Move the current pane left)  
+    PREFIX <kbd>}</kbd> (Move the current pane right)  
 
 * Resizing Panes
 
@@ -82,17 +82,17 @@ You can also resize panes if you don’t like the layout defaults. I personally 
     PREFIX : resize-pane -t 2 20 (Resizes the pane with the id of 2 down by 20 cells)
     PREFIX : resize-pane -t -L 20 (Resizes the pane with the id of 2 left by 20 cells)
 
-* Copy mode:
+* Copy mode
 
-Pressing PREFIX [ places us in Copy mode. We can then use our movement keys to move our cursor around the screen. By default, the arrow keys work. we set our configuration file to use Vim keys for moving between windows and resizing panes so we wouldn’t have to take our hands off the home row. tmux has a vi mode for working with the buffer as well. To enable it, add this line to .tmux.conf:
+Pressing PREFIX <kbd>[</kbd> places us in "copy mode". We can then use our movement keys to move our cursor around the screen. By default, the arrow keys work. We set our configuration file to use Vim keys for moving between windows and resizing panes so we wouldn’t have to take our hands off the home row. Tmux has a vi mode for working with the buffer as well. To enable it, add this line to .tmux.conf:
 
     setw -g mode-keys vi
 
-With this option set, we can use h, j, k, and l to move around our buffer.
+With this option set, we can use <kbd>h</kbd>, <kbd>j</kbd>, <kbd>k</kbd>, and <kbd>l</kbd> to move around our buffer.
 
-To get out of Copy mode, we just press the ENTER key. Moving around one character at a time isn’t very efficient. Since we enabled vi mode, we can also use some other visible shortcuts to move around the buffer.
+To get out of Copy mode, we just press the <kbd>Enter</kbd> key. Moving around one character at a time isn’t very efficient. Since we enabled vi mode, we can also use some other visible short cuts to move around the buffer.
 
-For example, we can use "w" to jump to the next word and "b" to jump back one word. And we can use "f", followed by any character, to jump to that character on the same line, and "F" to jump backwards on the line.
+For example, we can use <kbd>w</kbd> to jump to the next word and <kbd>b</kbd> to jump back one word. And we can use <kbd>f</kbd>, followed by any character, to jump to that character on the same line, and <kbd>F</kbd> to jump backwards on the line.
 
        Function                vi             emacs
        Back to indentation     ^              M-m
@@ -128,10 +128,10 @@ For example, we can use "w" to jump to the next word and "b" to jump back one wo
 
 * Misc
 
-    d  detach
-    t  big clock
-    ?  list shortcuts
-    :  prompt
+    <kbd>d</kbd>  detach  
+    <kbd>t</kbd>  big clock  
+    <kbd>?</kbd>  list shortcuts  
+    <kbd>:</kbd>  prompt  
 
 * Configurations Options:
 ```
