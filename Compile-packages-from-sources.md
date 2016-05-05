@@ -1,6 +1,6 @@
 ### Install Dependencies
 
-Entware-ng uses OpenWrt Buildroot, please [install its dependencies](http://wiki.openwrt.org/doc/howto/buildroot.exigence#install_procedure_on_linux) first.
+Make sure that there is at least 7 GB of free disk space. Entware-ng uses [OpenWrt Buildroot](https://wiki.openwrt.org/about/toolchain), please [install its dependencies (=step 1, without subversion mercurial)](http://wiki.openwrt.org/doc/howto/buildroot.exigence#install_procedure_on_linux) first.
 
 ### Clone repo
 
