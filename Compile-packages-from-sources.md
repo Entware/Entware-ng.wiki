@@ -46,7 +46,7 @@ You can speed up compilation on multiprocessor systems by running several build 
 ```
 make -j4 package/compile
 ```
-## You can run make in several steps
+### You can run make in several steps
 ```
 make tools/install
 make toolchain/install
@@ -55,5 +55,5 @@ make package/compile
 ```
 This can also be used in case you don't need to build all packages. Replace the last command with the command to build the package you need.
 
-## Error in tools or toolchain
+### Error in tools or toolchain
 In case there is an error in the tools/install or toolchain/install phase, and you do change your configuration, remember to run a `make dirclean` instead of `make clean`. To clean only one specific part you can run a `make toolchain/uClibc/headers/clean` for example.
