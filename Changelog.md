@@ -120,7 +120,7 @@ Here is a list of upgraded packages, the new ones are highlighted by hyper link.
 * tinc 1.0.28-1,
 * tor-geoip 0.2.7.6-2,
 * tor 0.2.7.6-2,
-* transmission was split into two sets: transmission-*-openssl and transmission-*-polarssl,
+* transmission was split into two sets: transmission-**-openssl and transmission-**-polarssl,
 * tvheadend 4.0.9-1,
 * twisted 16.0.0-1,
 * usbutils 007-3,
