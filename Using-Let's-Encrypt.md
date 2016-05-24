@@ -35,7 +35,7 @@ Now start web server and make sure it's available from internet as http://my.dom
 
 Prepare folder, which will be used by Let's Encrypt service to make sure this web server belongs to you:
 ```
-echo WELLKNOWN="/opt/share/nginx/html/.well-known/acme-challenge" > config.sh
+echo WELLKNOWN="/opt/share/nginx/html/.well-known/acme-challenge" > config
 mkdir -p /opt/share/nginx/html/.well-known/acme-challenge
 ```
 and start script to get new SSL sertificate:
@@ -109,7 +109,7 @@ chmod +x /opt/etc/cron.monthly/renew_certs.sh
 ```
 Don't forget to start cron:
 ```
-/opt/etc/init.d/S10cron
+/opt/etc/init.d/S10cron start
 ```
 
 
