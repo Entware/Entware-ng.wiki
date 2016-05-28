@@ -14,7 +14,7 @@ This How-To helps to configure A+ SSL protected web server, using [nginx](http:/
 
 Install necessary packages:
 ```
-opkg install bash ca-certificates coreutils-mktemp curl grep nginx openssl-util
+opkg install bash ca-certificates coreutils-mktemp curl diffutils grep nginx openssl-util
 ```
 Download helper script to get/renew Let's Encrypt certificates:
 ```
