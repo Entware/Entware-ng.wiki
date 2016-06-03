@@ -59,6 +59,12 @@ Processing my.domain.ru
  + Creating fullchain.pem...
  + Done!
 ```
+>**Note**: You may encounter errors here depending on your settings. Many people have found it necessary to add the following to their server block for their configuration
+```
+location ^~ /.well-known {
+	allow all;
+}
+```
 
 The next step can take from five minutes (on Asus RT-N66U) to one hour (on Asus RT-N14U). If you've got Linux PC, you can run following command on PC then transfer **dhparams.pem** to router:
 ```
@@ -112,6 +118,23 @@ Don't forget to start cron:
 /opt/etc/init.d/S10cron start
 ```
 
+## Known Issues
+
+***
+
+Depending on the version of busybox you are running on your router, there is an issue with the tr command that was later fixed, whereby lowercase letter 'u' is incorrectly replaced with a lowercase letter 'l', and uppercase letter 'U' is ignored when doing uppercase->lowercase replacements.
+
+As a workaround, if you have a domain with a letter U/u in it, you can change the following line in letsencrypt.sh - and then be sure to use all lowercase letters when passing your domain name(s).
+
+>_**Change Line 627 in letsencrypt.sh**_
+>
+>_From the Following:_
+>
+>`for line in $(<"${DOMAINS_TXT}" tr -d '\r' | tr '[:upper:]' '[:lower:]' | _sed -e 's/^[[:space:]]*//g' -e 's/[[:space:]]*$//g' -e 's/[[:space:]]+/ /g' | (grep -vE '^(#|$)' || true)); do`
+>
+>_to the below:_
+>
+>`for line in $(<"${DOMAINS_TXT}" tr -d '\r' | _sed -e 's/^[[:space:]]*//g' -e 's/[[:space:]]*$//g' -e 's/[[:space:]]+/ /g' | (grep -vE '^(#|$)' || true)); do`
 
 ## Links
 
