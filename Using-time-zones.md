@@ -64,7 +64,7 @@ and make it executable:
 chmod +x /opt/etc/init.d/S00timezone
 ```
 
-Some firmwares to not have write access to /etc folder. In this case you can set timezone through TZ variable by setting it to `TZ=/opt/share/zoneinfo/Europe/Moscow`. Just add this line to /opt/etc/init.d/rc.unslung before the services cycle. Add `export TZ=/opt/share/zoneinfo/Europe/Moscow` to .profile in your HOME directory or to `/opt/etc/profile` (globally).
+Some firmwares to not have write access to /etc folder. In this case you can set timezone through TZ variable by setting it to `TZ=:/opt/share/zoneinfo/Europe/Moscow`. Just add this line to /opt/etc/init.d/rc.unslung before the services cycle. Add `export TZ=:/opt/share/zoneinfo/Europe/Moscow` to .profile in your HOME directory or to `/opt/etc/profile` (globally).
 
 
 ## Links
