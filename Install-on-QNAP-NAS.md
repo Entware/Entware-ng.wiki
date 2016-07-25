@@ -13,3 +13,5 @@ This package will autodetect NAS platform and deploy appropriate Entware binarie
 On Intel based devices with 64-bit kernel you can manually choose between x64 and x32 feed by installing one of the this packages:
 * http://pkg.entware.net/binaries/x86-32/installer/Entware-ng_0.97.qpkg
 * http://pkg.entware.net/binaries/x86-64/installer/Entware-ng_0.97.qpkg
+
+More details on installation are here - https://forum.qnap.com/viewtopic.php?f=351&t=116737
