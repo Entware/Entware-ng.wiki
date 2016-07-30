@@ -46,7 +46,9 @@ at the end of this file. The last line ensures that Entware services will be sta
 ```
 . /opt/etc/profile
 ```
-It will add `/opt/bin` and `/opt/sbin` to the PATH variable for interactive login.
+It will add `/opt/bin` and `/opt/sbin` to the PATH variable for interactive login.!
+
+Remark! According to https://github.com/Entware-ng/Entware-ng/issues/353 in DSM 6.0 /etc/profile should be modified.
 
 **6**. Reboot your NAS.
 
