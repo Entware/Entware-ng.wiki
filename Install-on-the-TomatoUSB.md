@@ -4,7 +4,7 @@ This how to describes installing Entware-ng for the Tomato open-source router fi
 
 ## Requirements
 
-* USB stick - 8MB or more in size,
+* USB stick - 8MB or more in size (keep in mind this becomes your main hard drive, choose size appropriately)
 * USB-capable router running TomatoUSB.
 
 
