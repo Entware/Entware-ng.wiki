@@ -26,22 +26,6 @@ EOF
 echo "/etc/fstab" >> /usr/local/.files
 echo "/dev/discs/disc0/part1  /opt            ext3    rw,noatime      1       1" >> /etc/fstab
 chmod +x /usr/local/sbin/*
-flashfs save && flashfs commit && flashfs enable && rebootmkdir -p /usr/local/sbin
-cat << EOF > /usr/local/sbin/pre-shutdown
-#! /bin/sh
-/opt/etc/init.d/rc.unslung stop
-sleep 10s
-for i in `cat /proc/mounts | awk '$3 ~ /ext[23]/ {print($1)}'` ; do
-  mount -oremount,ro $i
-done
-EOF
-cat << EOF > /usr/local/sbin/post-mount
-#! /bin/sh
-/opt/etc/init.d/rc.unslung start
-EOF
-echo "/etc/fstab" >> /usr/local/.files
-echo "/dev/discs/disc0/part1  /opt            ext3    rw,noatime      1       1" >> /etc/fstab
-chmod +x /usr/local/sbin/*
 flashfs save && flashfs commit && flashfs enable && reboot
 ```
 
