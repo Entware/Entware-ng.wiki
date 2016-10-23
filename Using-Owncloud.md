@@ -33,6 +33,7 @@ php5-mod-simplexml \
 php5-mod-sqlite3 \
 php5-mod-xml \
 php5-mod-xmlwriter \
+php5-mod-xmlreader \
 php5-mod-zip
 ```
 * Download and unpack ownCloud files:
