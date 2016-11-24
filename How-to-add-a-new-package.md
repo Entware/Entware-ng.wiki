@@ -17,9 +17,13 @@ By copying a ready-made file name `.config` from folder `configs`. In this examp
 
 ###Prepare build environement
 The full execution op OpenWRT Buildroot environment a.k.a. rebuild repo a.k.a. `make` in folder ./Entware-ng is not necessary. You only need:
+
 `$ make tools/install`
+
 `$ make toolchain/install`
+
 `$ make target/compile`
+
 Note: I'm not sure whether this `target/compile` step is necessary, its in the [OpenWrt build one package from scratch](https://wiki.openwrt.org/doc/howto/build.a.package) instructions.
 
 ###Compile test package
