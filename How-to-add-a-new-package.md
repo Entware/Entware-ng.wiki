@@ -59,5 +59,6 @@ Or in the more verbose `make package/xxxxx/compile V=s` output this "mistake" wi
     make[2]: Leaving directory `/Volumes/Case-sensitive/Entware-ng/package/SECTION/subfolder/my_package_name'
     make[1]: Leaving directory `/Volumes/Case-sensitive/Entware-ng'
 
-There is a graphical (ncurses based) tool to enable your package: `$ make menuconfig`.
+There is a graphical (ncurses based) tool to enable your package: `$ make menuconfig`. Make sure your package is present in packages list **and** selected `[*]` or `[M]`.
+
 In case you prefer the command line ...(instructions will follow within a few hours)...
