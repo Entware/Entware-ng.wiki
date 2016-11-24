@@ -28,8 +28,9 @@ Now you should be ready to compile an individual package. For starters test the 
 `$ make package/usbreset/compile`
 
 When everything succeeds your package ends up in a subfolder of the Entware-ng "bin" folder. For this mipselsf based example, you should find the .ipk file at bin/mipselsf-uClibc/packages:
-`$ ls bin/mipselsf-uClibc/packages | grep usbreset`
-`usbreset_4_mipselsf.ipk`
+
+    $ ls bin/mipselsf-uClibc/packages | grep usbreset
+    usbreset_4_mipselsf.ipk
 
 Your first package is successfully made. Now it's time to ... 
 
