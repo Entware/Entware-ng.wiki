@@ -62,9 +62,12 @@ Or in the more verbose `make package/xxxxx/compile V=s` output this "mistake" wi
     make[2]: Leaving directory `/Volumes/Case-sensitive/Entware-ng/package/SECTION/subfolder/my_package_name'
     make[1]: Leaving directory `/Volumes/Case-sensitive/Entware-ng'
 
-There is a graphical (ncurses based) tool to enable your package: `$ make menuconfig`. Make sure your package is present in packages list **and** selected `[*]` or `[M]`.
+###Enable your package in .config
+A command line interactive tool that lists the new options is `$ make oldconfig`. This will list all .config options and ask a question for each newly added package. Choose `[m]` for each package you might wish to build. In case there are no new options to configure, the output will be `# configuration written to .config`.
 
-In case you prefer the non interactive command line, you can use this stream editor command to search for the "not set" text string and replace it with the string that will enable the make of your package:
+There also is a graphical (ncurses based) tool to enable your package: `$ make menuconfig`. Make sure your package is present in packages list **and** selected `[*]` or `[M]`.
+
+In case you prefer a non interactive command line, there is a third option. You can use this stream editor command to search for the "not set" text string and replace it with the string that will enable the make of your package:
 
     $ sed -ir 's/# CONFIG_PACKAGE_my_package_name is not set/CONFIG_PACKAGE_my_package_name=m/' .config
 
