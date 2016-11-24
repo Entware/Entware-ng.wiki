@@ -24,15 +24,16 @@ The full execution op OpenWRT Buildroot environment a.k.a. rebuild repo a.k.a. `
 Note: I'm not sure whether this `target/compile` step is necessary, its in the [OpenWrt build one package from scratch](https://wiki.openwrt.org/doc/howto/build.a.package) instructions.
 
 ###Compile test package
-Now you should be ready to compile an individual package. For starters test the package usbreset:
-`$ make package/usbreset/compile`
+Now you should be ready to compile an individual package. For starters you can test `make package/.../compile` using a tiny package that hasn't got dependencies, for example `usbreset`:
+
+    $ make package/usbreset/compile
 
 When everything succeeds your package ends up in a subfolder of the Entware-ng "bin" folder. For this mipselsf based example, you should find the .ipk file at bin/mipselsf-uClibc/packages:
 
     $ ls bin/mipselsf-uClibc/packages | grep usbreset
     usbreset_4_mipselsf.ipk
 
-Your first package is successfully made. Now it's time to ... 
+When you see the ..._mipselsf.ipk output, your first package is successfully build. Now it's time to ... 
 
 #Create your own package
 ###Create Makefile
