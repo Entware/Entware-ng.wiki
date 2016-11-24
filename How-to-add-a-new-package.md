@@ -37,4 +37,29 @@ When everything succeeds your package ends up in a subfolder of the Entware-ng "
 Your first package is successfully made. Now it's time to ... 
 
 #Create your own package
+###Create Makefile
 For starters read [OpenWrt creating packages](https://wiki.openwrt.org/doc/howto/build.a.package) and use one of the Makefiles that is already in the Entware-ng or OpenWrt repository, and modify that file to your needs.
+
+##Enable package in the build configuration
+Next step, is that you also instruct your configuration (`.config` file) to Make the desired package. 
+
+###Forget to enable?
+Without adapting your configuration file, the command `make package/xxxxx/compile` after a few seconds will enter your package folder:
+
+     make[1] package/my_package_name/compile
+     make[2] -C package/libs/toolchain compile
+     make[2] -C package/SECTION/subfolder/my_package_name compile
+
+And immediately (not build the package at all) return to your command prompt.
+
+Or in the more verbose `make package/xxxxx/compile V=s` output this "mistake" will look like:
+
+    make[1]: Entering directory `/Volumes/Case-sensitive/Entware-ng'
+    make[2]: Entering directory `/Volumes/Case-sensitive/Entware-ng/package/libs/toolchain'
+    make[2]: Leaving directory `/Volumes/Case-sensitive/Entware-ng/package/libs/toolchain'
+    make[2]: Entering directory `/Volumes/Case-sensitive/Entware-ng/package/SECTION/subfolder/my_package_name'
+    make[2]: Leaving directory `/Volumes/Case-sensitive/Entware-ng/package/SECTION/subfolder/my_package_name'
+    make[1]: Leaving directory `/Volumes/Case-sensitive/Entware-ng'
+
+There is a graphical (ncurses based) tool to enable your package: `$ make menuconfig`.
+In case you prefer the command line ...(instructions will follow within a few hours)...
