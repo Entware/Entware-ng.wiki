@@ -28,7 +28,7 @@ Note: I'm not sure whether this `target/compile` step is necessary, its in the [
 
 ###Compile test package
 Now you should be ready to compile an individual package. For starters test the package usbreset:
-`$ make package/usbreset/install`
+`$ make package/usbreset/compile`
 
 When everything succeeds your package ends up in a subfolder of the Entware-ng "bin" folder. For this mipselsf based example, you should find the .ipk file at bin/mipselsf-uClibc/packages:
 `$ ls bin/mipselsf-uClibc/packages | grep usbreset`
