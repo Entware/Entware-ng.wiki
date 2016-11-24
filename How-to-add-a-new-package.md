@@ -44,7 +44,7 @@ For starters read [OpenWrt creating packages](https://wiki.openwrt.org/doc/howto
 ##Enable package in the build configuration
 Next step, is that you also instruct your configuration (`.config` file) to Make the desired package. 
 
-###Forget to enable?
+###Forgot to enable your package?
 Without adapting your configuration file, the command `make package/xxxxx/compile` after a few seconds will enter your package folder:
 
      make[1] package/my_package_name/compile
