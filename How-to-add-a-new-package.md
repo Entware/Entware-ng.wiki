@@ -39,7 +39,7 @@ When you see the ..._mipselsf.ipk output, your first package is successfully bui
 
 #Create your own package
 ###Create Makefile
-For starters read [OpenWrt creating packages](https://wiki.openwrt.org/doc/howto/build.a.package) and use one of the Makefiles that is already in the Entware-ng or OpenWrt repository, and modify that file to your needs.
+For starters read [OpenWrt creating a package](https://wiki.openwrt.org/doc/howto/build.a.package) and as a reference there is [OpenWrt creating packages](https://wiki.openwrt.org/doc/devel/packages). Hint: use one of the Makefiles that is already in the Entware-ng or OpenWrt repository, and modify that file to your needs.
 
 ##Enable package in the build configuration
 Next step, is that you also instruct your configuration (`.config` file) to Make the desired package. 
