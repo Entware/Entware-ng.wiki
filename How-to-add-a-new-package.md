@@ -62,4 +62,15 @@ Or in the more verbose `make package/xxxxx/compile V=s` output this "mistake" wi
 
 There is a graphical (ncurses based) tool to enable your package: `$ make menuconfig`. Make sure your package is present in packages list **and** selected `[*]` or `[M]`.
 
-In case you prefer the command line ...(instructions will follow within a few hours)...
+In case you prefer the non interactive command line, you can use this stream editor command to search for the "not set" text string and replace it with the string that will enable the make of your package:
+
+    $ sed -ir 's/# CONFIG_PACKAGE_my_package_name is not set/CONFIG_PACKAGE_my_package_name=m/' .config
+
+A step-by-step example for the package `ucspi-tcp`. This shows the configuration file before, the command to run the search-and-replace enable package operation, and the .config file after the change so you can verify that this change is actually made:
+
+    $ cat .config | grep ucspi-tcp
+    # CONFIG_PACKAGE_ucspi-tcp is not set
+    $ sed -ir 's/# CONFIG_PACKAGE_ucspi-tcp is not set/CONFIG_PACKAGE_ucspi-tcp=m/' .config
+    $ cat .config | grep ucspi-tcp
+    CONFIG_PACKAGE_ucspi-tcp=m
+
