@@ -5,11 +5,14 @@ First setup an environment that meets [OpenWrt buildroot](https://wiki.openwrt.o
 
 ###Setup Entware-ng
 Then setup Entware-ng by cloning its repository:
+
 `$ git clone https://github.com/Entware-ng/Entware-ng.git`
+
 `$ cd Entware-ng`
 
 ###Setup the configuration for the target device
 By copying a ready-made file name `.config` from folder `configs`. In this example the target is a Asus RT-N56U, which contains a `MIPS` based processor, that processor required the bytes to be ordered in little endian (`el`), and the processor doesn't contain a floating point unit (FPU), that is why floating point operations need to be done in software (`sf`). This all means you need the configs file that is named `mipselsf`:
+
 `$ cp configs/mipselsf.config .config`
 
 ###Prepare build environement
