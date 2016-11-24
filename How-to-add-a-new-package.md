@@ -1,3 +1,5 @@
+For the case where Entware-ng doesn't have the package on board that you wish to use, and your freely asked request for a new package gets declined, you have the option to create an Entware-ng package yourself.
+
 #Prerequisites
 
 ###Meet OpenWrt dependencies
