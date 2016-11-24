@@ -3,7 +3,7 @@ For the case where Entware-ng doesn't have the package on board that you wish to
 #Prerequisites
 
 ###Meet OpenWrt dependencies
-First setup an environment that meets [OpenWrt buildroot](https://wiki.openwrt.org/about/toolchain) dependencies as can be fond in [OpenWrt build system installation](https://wiki.openwrt.org/doc/howto/buildroot.exigence). This is because Entware-ng is a modified OpenWrt environment.
+First setup an environment that meets [OpenWrt buildroot](https://wiki.openwrt.org/about/toolchain) dependencies as can be read in [OpenWrt build system installation](https://wiki.openwrt.org/doc/howto/buildroot.exigence). This is because Entware-ng is a modified OpenWrt environment.
 
 ###Setup Entware-ng
 Then setup Entware-ng by cloning its repository:
