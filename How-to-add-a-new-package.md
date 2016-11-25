@@ -38,7 +38,7 @@ When everything succeeds your package ends up in a subfolder of the Entware-ng "
 When you see the ..._mipselsf.ipk output, your first package is successfully build. Now it's time to ... 
 
 #Create your own package
-###Create Makefile
+##Create Makefile
 For starters read [OpenWrt creating a package](https://wiki.openwrt.org/doc/howto/build.a.package) and as a reference there is [OpenWrt creating packages](https://wiki.openwrt.org/doc/devel/packages). Hint: use one of the Makefiles that is already in the Entware-ng or OpenWrt repository, and modify that file to your needs.
 
 ##Enable package in the build configuration
@@ -79,3 +79,5 @@ A step-by-step example for the package `ucspi-tcp`. This shows the configuration
     $ cat .config | grep ucspi-tcp
     CONFIG_PACKAGE_ucspi-tcp=m
 
+##Optional: create startup script
+You might want to start your package automatically when the router starts. For this purpose the router does execute scripts located in the folder '/opt/etc/init.d/'. Here is a point where Entware-ng is different from OpenWrt. OpenWrt also uses an 'unit.d' folder (where init is short for initialization) containing scripts. Though the OpenWrt init scripts are not compatible with Entware. OpenWrt uses 'rc.common' where Entware-ng uses "helper" scripts named 'rc.func' and 'rc.unslung' and the structure of the S00Xxx scripts are different. I am still struggling with a lack of documentation. Writing this page is to be continued...
