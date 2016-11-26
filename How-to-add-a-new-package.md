@@ -80,4 +80,32 @@ A step-by-step example for the package `ucspi-tcp`. This shows the configuration
     CONFIG_PACKAGE_ucspi-tcp=m
 
 ##Optional: create startup script
-You might want to start your package automatically when the router starts. For this purpose the router does execute scripts located in the folder '/opt/etc/init.d/'. Here is a point where Entware-ng is different from OpenWrt. OpenWrt also uses an 'unit.d' folder (where init is short for initialization) containing scripts. Though the OpenWrt init scripts are not compatible with Entware. OpenWrt uses 'rc.common' where Entware-ng uses "helper" scripts named 'rc.func' and 'rc.unslung' and the structure of the S00Xxx scripts are different. I am still struggling with a lack of documentation. Writing this page is to be continued...
+You might want to start your package automatically when the router starts. For this purpose the router does execute scripts located in the folder '/opt/etc/init.d/'. 
+
+###Entware-ng init system
+Here is a point where Entware-ng and its predecessor Entware are different from OpenWrt. OpenWrt as well as Entware both use an 'init.d' folder (where init is short for initialization) containing scripts. Though the OpenWrt init scripts are not compatible with Entware. [OpenWrt uses "rc.common"](https://wiki.openwrt.org/doc/techref/initscripts) where on the contrary [Entware uses "rc.func"](https://github.com/Entware/rtndev/blob/master/uclibc-opt/files/rc.func) as a wrapper to provide its main and default functionality. "Rc.func" does not check the script prior to execution as is done by OpenWrt's rc.common. [Entware also uses "rc.unslung"](https://github.com/Entware/rtndev/blob/master/uclibc-opt/files/rc.unslung) as the helper script to start and stop all /init.d/ scripts. To be precise rc.unslung will process all executable files that start with a capital `S` and will do that in sorted order. Except for stopping, restarting and killing, then the executable `S*` init script files will be processed in reverse sorted order.
+
+###rc.func
+Learn yourself bash scriptign and [have a look inside rc.func](https://github.com/Entware/rtndev/blob/master/uclibc-opt/files/rc.func) to understand its functionality. By this rc.func template, the available commands for an init scripts are as follows: 
+
+    start         Start the service
+    stop          Stop the service
+    restart       Restart the service
+    check         Check the service (dead or alive)
+    kill          Kill the service
+    reconfigure   Reload configuration files (sends SIGHUP signal)
+
+###Entware-ng init script
+An example Entware init script, [S15upsd init from the nut package](https://github.com/Entware-ng/entware-packages/blob/master/net/nut/files/S15upsd), looks like this:
+
+    #!/bin/sh
+    
+    ENABLED=yes
+    PROCS=upsd
+    ARGS="-u admin"
+    PREARGS=""
+    DESC=$PROCS
+    PATH=/opt/sbin:/opt/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+    
+    . /opt/etc/init.d/rc.func
+
