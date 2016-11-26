@@ -79,7 +79,7 @@ A step-by-step example for the package `ucspi-tcp`. This shows the configuration
     $ cat .config | grep ucspi-tcp
     CONFIG_PACKAGE_ucspi-tcp=m
 
-##Optional: create startup script
+##Create startup script (optional)
 You might want to start your package automatically when the router starts. For this purpose the router does execute scripts located in the folder '/opt/etc/init.d/'. 
 
 ###Entware-ng init system
@@ -94,6 +94,10 @@ Learn yourself bash scriptign and [have a look inside rc.func](https://github.co
     check         Check the service (dead or alive)
     kill          Kill the service
     reconfigure   Reload configuration files (sends SIGHUP signal)
+
+All these arguments can be passed to the script when run. For example, to restart the service call it with restart:
+
+    # /opt/etc/init.d/my_init_script restart
 
 ###Entware-ng init script
 An example Entware init script, [S15upsd init from the nut package](https://github.com/Entware-ng/entware-packages/blob/master/net/nut/files/S15upsd), looks like this:
