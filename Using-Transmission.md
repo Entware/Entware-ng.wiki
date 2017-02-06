@@ -68,7 +68,7 @@ Make new script `/opt/etc/transmission/tr_added.sh` with this content:
 ```
 #!/bin/sh
 
-base_url='http://torrentz.eu'
+base_url='http://torrentz2.eu'
 pattern='announcelist_[0-9]+'
 
 if [ -z "$TR_TORRENT_HASH" ] ; then
