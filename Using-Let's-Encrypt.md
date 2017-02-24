@@ -19,7 +19,7 @@ opkg install bash ca-certificates coreutils-mktemp curl diffutils grep nginx ope
 Download helper script to get/renew Let's Encrypt certificates:
 ```
 cd /opt/etc/nginx
-curl -O https://raw.githubusercontent.com/lukas2511/letsencrypt.sh/master/letsencrypt.sh
+curl -O https://raw.githubusercontent.com/lukas2511/dehydrated/master/dehydrated
 ```
 Edit two sections at `/opt/etc/nginx/nginx.conf`:
 * in `server` section:
@@ -40,11 +40,11 @@ mkdir -p /opt/share/nginx/html/.well-known/acme-challenge
 ```
 and start script to get new SSL sertificate:
 ```
-bash ./letsencrypt.sh --domain my.domain.ru --cron
+bash ./dehydrated --domain my.domain.ru --cron
 ```
 You'll get following answer if all goes fine:
 ```
-/opt/etc/nginx # bash ./letsencrypt.sh --domain my.domain.ru --cron
+/opt/etc/nginx # bash ./dehydrated --domain my.domain.ru --cron
 # INFO: Using main config file /opt/etc/nginx/config.sh
 Processing my.domain.ru
  + Signing domains...
@@ -106,7 +106,7 @@ Create cron job by placing following script to **/opt/etc/cron.monthly/renew_cer
 ```
 #!/bin/sh
 cd /opt/etc/nginx
-bash ./letsencrypt.sh --domain my.domain.ru --cron
+bash ./dehydrated --domain my.domain.ru --cron
 nginx -s reload
 ```
 and make it executable:
@@ -124,9 +124,9 @@ Don't forget to start cron:
 
 Depending on the version of busybox you are running on your router, there is an issue with the tr command that was later fixed, whereby lowercase letter 'u' is incorrectly replaced with a lowercase letter 'l', and uppercase letter 'U' is ignored when doing uppercase->lowercase replacements.
 
-As a workaround, if you have a domain with a letter U/u in it, you can change the following line in letsencrypt.sh - and then be sure to use all lowercase letters when passing your domain name(s).
+As a workaround, if you have a domain with a letter U/u in it, you can change the following line in dehydrated - and then be sure to use all lowercase letters when passing your domain name(s).
 
->_**Change Line 627 in letsencrypt.sh**_
+>_**Change Line 627 in dehydrated**_
 >
 >_From the Following:_
 >
