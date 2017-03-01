@@ -34,6 +34,10 @@ wget -O - http://pkg.entware.net/binaries/x86-32/installer/entware_install.sh | 
 ```
 wget -O - http://pkg.entware.net/binaries/x86-64/installer/entware_install.sh | /bin/sh
 ```
+* for MIPS
+```
+wget -O - http://pkg.entware.net/binaries/mipsel/installer/installer.sh | /bin/sh
+```
 
 **4**. Edit `/etc/rc.local` file with a text editor and insert following strings
 ```
