@@ -15,7 +15,7 @@ iptables -I INPUT -p udp --destination-port 51413 -j ACCEPT
 ## Installation
 
 ```
-opkg install transmission-web nano
+opkg install transmission-web transmission-daemon-openssl nano
 ```
 Create the data directories (adjust as desired):
 ```
