@@ -68,7 +68,7 @@ Make new script `/opt/etc/transmission/tr_added.sh` with this content:
 ```
 #!/bin/sh
 
-base_url='http://torrentz2.eu'
+base_url='https://torrentz2.eu'
 pattern='announcelist_[0-9]+'
 
 if [ -z "$TR_TORRENT_HASH" ] ; then
@@ -76,7 +76,7 @@ if [ -z "$TR_TORRENT_HASH" ] ; then
     exit 1
 fi
 
-announce_list=`wget -qO - ${base_url}/$TR_TORRENT_HASH | grep -Eo "${pattern}"`
+announce_list=`wget --no-check-certificate -qO - ${base_url}/$TR_TORRENT_HASH | grep -Eo "${pattern}"`
 
 if [ -z "$announce_list" ] ; then
     logger -t $(basename $0) "No additional trackers found for $TR_TORRENT_NAME, sorry."
