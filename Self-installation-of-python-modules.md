@@ -1,8 +1,10 @@
-#Prerequisites
+## Prerequisites
+
 To install python modules that have C extensions install gcc as described in [[Using-gcc-(native-compilation)|Using-gcc-(native-compilation)]]. You do not need to assign any special environment variables by running `/opt/bin/gcc_env.sh`, all needed flags will be used automatically by python. If your Python module has C extension that depends on some library, install this library with opkg before python module building.
 
-#Using pip
-Install python-pip package `opkg install python-pip`.
+## Using pip
+
+Install python-pip package `opkg install python-pip` and run `pip install --upgrade pip setuptools`.
 
 If your home directory point to ram (tmpfs), create a directory on your storage. pip creates big caches and will fill you ram quickly. To install a python module simply run `HOME=<storage directory> python pip install <module-name>`:
 
@@ -49,7 +51,8 @@ Files:
 
 _regex.so file here was compiled automatically by pip.
 
-#Using Python
+## Using Python
+
 Sometimes you may encounter some errors during compilation. For example when you use pip to install cffi the libffi library will not be found.  Entware (Openwrt in fact) does not install libffi.so symlink in /opt/lib. There is only symlink libffi.so.6 there. You can create missing link manually or fix the installation files. This can be done as follows. First download cffi archive and unpack to some directory. Short investigation shows that setup.py has a line `libraries = ['ffi']` with the missing library. Edit it, and change to `libraries = [':libffi.so.6']`. Now run `python setyp.py build`:
 
 ```
