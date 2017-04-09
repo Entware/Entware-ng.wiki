@@ -1,4 +1,5 @@
-#Prerequisites
+## Prerequisites
+
 Before you start to install perl modules please install
 
 1. gcc - follow instructions here: [[Using-gcc-(native-compilation)|Using-gcc-(native-compilation)]]. You do not need to assign any special environment variables by running `/opt/bin/gcc_env.sh`, all needed flags will be used automatically by perl.
@@ -11,7 +12,8 @@ Before you start to install perl modules please install
 
 5. make: `opkg install make`
 
-#Manual installation.
+## Manual installation.
+
 Perl modules can be installed manually. Start with installing http://search.cpan.org/~gbarr/CPAN-DistnameInfo-0.12/lib/CPAN/DistnameInfo.pm - it may be later used by CPAN. Download and unpack CPAN-DistnameInfo-0.12.tar.gz. In the directory with unpacked archive run `perl Makefile.PL`, 'make' and 'make install':
 
 ```
@@ -32,7 +34,8 @@ Appending installation info to /opt/lib/perl5/5.22/perllocal.pod
 
 This method can be used for other perl modules.
 
-#Using CPAN
+## Using CPAN
+
 CPAN system can create a huge cache in your home dir. If your home directory is in RAM create any folder on storage and use it as HOME. Start CPAN with `HOME=<your folder for cache> perl -MCPAN -e shell`:
 
 ```
