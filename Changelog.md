@@ -1,7 +1,11 @@
-Here is a list of upgraded packages, the new ones are highlighted by hyper link.  
+The last changes in repo shown [here](http://entware.net/). This page stay here just for history.
 
+---
+
+Here is a list of upgraded packages, the new ones are highlighted by hyper link.  
 ### April, 2017
-***
+
+<details><summary>details</summary><p>
 
 * [adb android.5.0.2_r1-1](http://tools.android.com/),
 * agetty 2.29.2-1,
@@ -186,10 +190,11 @@ Here is a list of upgraded packages, the new ones are highlighted by hyper link.
 * zabbix 3.2.4-1,
 * znc 1.6.4-1,
 * zoneinfo 2017b-1.
-
+</p></details>
 
 ### February, 2017
-***
+
+<details><summary>details</summary><p>
 
 * 3proxy 0.8.9-1,
 * [addrwatch 0.8-1](https://github.com/fln/addrwatch),
@@ -346,9 +351,11 @@ Here is a list of upgraded packages, the new ones are highlighted by hyper link.
 * zerotier 1.1.14-4,
 * zip 3.0-3.
 
+</p></details>
 
 ### December, 2016
-***
+
+<details><summary>details</summary><p>
 
 Mipsel toolchain: GCC 5.4.0, uClibc-ng 1.0.17.
 
@@ -515,9 +522,11 @@ Mipsel toolchain: GCC 5.4.0, uClibc-ng 1.0.17.
 * youtube-dl 2016.11.27-1,
 * znc 1.6.3-5,
 * zoneinfo 2016j-1. 
+</p></details>
 
 ### November, 2016
-***
+
+<details><summary>details</summary><p>
 
 * asciinema 1.3.0-1,
 * [collectd 5.5.2-2](https://collectd.org/),
@@ -527,9 +536,11 @@ Mipsel toolchain: GCC 5.4.0, uClibc-ng 1.0.17.
 * [dante 1.4.1-1](https://www.inet.no/dante/index.html),
 * [stress 1.0.4-1](https://linux.die.net/man/1/stress),
 * [zile 2.3.24-4](https://www.gnu.org/software/zile/).
+</p></details>
 
 ### October, 2016
-***
+
+<details><summary>details</summary><p>
 
 * 3proxy 0.8.7-1,
 * amule 2.3.2-1,
@@ -688,18 +699,22 @@ Mipsel toolchain: GCC 5.4.0, uClibc-ng 1.0.17.
 * zope-interface 4.3.2-1.
 
 
+</p></details>
 
 ### September, 2016
-***
+
+<details><summary>details</summary><p>
 
 * [hub-ctrl 1.0-1](https://github.com/codazoda/hub-ctrl.c),
 * [unionfs-fuse 1.0-20160829-1](https://github.com/rpodgorny/unionfs-fuse),
 * [urbackup-server 2.0.33-1](https://www.urbackup.org/),
 * [xmlstarlet 1.6.1-1](http://xmlstar.sourceforge.net/).
 
+</p></details>
 
 ### August, 2016
-***
+
+<details><summary>details</summary><p>
 
 * apache 2.2.31-2,
 * aria2 1.25.0-2,
@@ -787,9 +802,11 @@ Mipsel toolchain: GCC 5.4.0, uClibc-ng 1.0.17.
 * ympd 1.3.0-20160214-2,
 * zerotier 1.1.14-1,
 * zope-interface 4.2.0-1.
+</p></details>
 
 ### July, 2016
-***
+
+<details><summary>details</summary><p>
 
 * accel-ppp 1.11.0-1,
 * acl 20160519-1,
@@ -948,9 +965,11 @@ Mipsel toolchain: GCC 5.4.0, uClibc-ng 1.0.17.
 * zoneinfo 2016f-1,
 * zsh 5.2-1.
 
+</p></details>
 
 ### June, 2016
-***
+
+<details><summary>details</summary><p>
 
 * jq 1.5-2,
 * [ocserv 0.11.2-1](http://www.infradead.org/ocserv/),
@@ -959,9 +978,11 @@ Mipsel toolchain: GCC 5.4.0, uClibc-ng 1.0.17.
 * syncthing 0.13.4-1,
 * ympd 1.2.3-20160214-2.
 
+</p></details>
 
 ### May, 2016
-***
+
+<details><summary>details</summary><p>
 
 
 * accel-ppp 1.10.2-1,
@@ -1100,17 +1121,21 @@ Mipsel toolchain: GCC 5.4.0, uClibc-ng 1.0.17.
 * zabbix- 3.0.1-1,
 * znc 1.6.2-2,
 * zoneinfo 2016d-1.
+</p></details>
 
 ### April, 2016
-***
+
+<details><summary>details</summary><p>
 
 * gw6c 6.0.1-1 was deleted, Freenet6 is over,
 * joe 4.1-1a, keymap included,
 * node_legacy v0.10.44-1,
 * vnstat 1.15-1.
+</p></details>
 
 ### March, 2016
-***
+
+<details><summary>details</summary><p>
 
 Toolchains was updated, GCC 5.3.0 with GO language support.
 
@@ -1273,9 +1298,11 @@ Toolchains was updated, GCC 5.3.0 with GO language support.
 * ziproxy 3.3.1-2,
 * zoneinfo 2016b-1.
 
+</p></details>
 
 ### February, 2016
-***
+
+<details><summary>details</summary><p>
 
 * aria2 1.20.0-1,
 * asterisk11-chan-motif 11.20.0-1, asterisk11-res-xmpp 11.20.0-1, asterisk18-chan-gtalk 1.8.32.3-4 modules added,
@@ -1333,9 +1360,11 @@ Toolchains was updated, GCC 5.3.0 with GO language support.
 * zlib-dev 1.2.8-1,
 * znc 1.6.2-1,
 * zoneinfo 2016a-1.
+</p></details>
 
 ### January, 2016
-***
+
+<details><summary>details</summary><p>
 
 Some tools for native compilation added for non-mipsel targets.
 
@@ -1416,9 +1445,11 @@ Some tools for native compilation added for non-mipsel targets.
 * vpnc-scripts 20151220-1,
 * wget 1.17.1-1.
 
+</p></details>
 
 ### December, 2015
-***
+
+<details><summary>details</summary><p>
 
 * 3proxy 0.7.1.3-1,
 * accel-ppp 1.9.0-20151130-1,
@@ -1586,9 +1617,11 @@ Some tools for native compilation added for non-mipsel targets.
 * zerotier 1.1.0-1,
 * zork 1.0-20140806-1.
 
+</p></details>
 
 ### November, 2015
-***
+
+<details><summary>details</summary><p>
 
 * 3proxy 0.7.1.3-1,
 * accel-ppp 1.9.0-20151130-1,
@@ -1705,7 +1738,8 @@ Some tools for native compilation added for non-mipsel targets.
 * zabbix 2.4.6-2,
 * zoneinfo-* 2015g-1,
 * zsh 5.1.1-1.
+</p></details>
 
-***
+---
 
 Previous changes logged [here](https://github.com/Entware/entware/wiki/Changelog).
