@@ -1,4 +1,4 @@
-The last changes in repo shown [here](http://entware.net/). This page stay here just for history.
+The last changes in repo shown [here](http://entware.net/). This page stays here just for history.
 
 ---
 
