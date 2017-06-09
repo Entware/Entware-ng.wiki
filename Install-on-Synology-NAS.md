@@ -46,11 +46,13 @@ wget -O - http://pkg.entware.net/binaries/mipsel/installer/installer.sh | /bin/s
 ```
 at the end of this file. The last line ensures that Entware services will be started at boot.
 
+Note: As of DSM 6.1, `/etc/rc.local` is no longer executed as part of the boot process (see [this thread](https://forum.synology.com/enu/viewtopic.php?t=116174)). Instead, you'll want to use the Task Scheduler to create a triggered task that runs on boot. Paste the lines above as your user-defined script.
+
 **5**. Add the following line in the end of `/root/.profile` file
 ```
 . /opt/etc/profile
 ```
-It will add `/opt/bin` and `/opt/sbin` to the PATH variable for interactive login.!
+It will add `/opt/bin` and `/opt/sbin` to the PATH variable for interactive login.
 
 Remark! According to https://github.com/Entware-ng/Entware-ng/issues/353 in DSM 6.0 `/etc/profile` should be modified.
 
@@ -65,7 +67,7 @@ You can use `mount -o bind` instead of creating symlinks. In this case execute t
 mkdir -p /opt
 mount -o bind /volume1/@entware-ng/opt /opt
 ```
-and insert the following lines to /etc/rc.local on step 4:
+and insert the following lines to `/etc/rc.local` or your scheduled task from step 4:
 ```
 mkdir -p /opt
 mount -o bind /volume1/@entware-ng/opt /opt
