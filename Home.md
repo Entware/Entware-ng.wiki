@@ -48,6 +48,20 @@ Downloading http://pkg.entware.net/binaries/mipsel/transmission-daemon_2.84-4_mi
 ```
 See `Using...` articles from right column to find out some use cases.
 
+### Note about packages upgrade
+
+In some rare cases you can fall into issue when new package wont start:
+```
+# opkg update
+# opkg upgrade
+# minidlna
+minidlna: error while loading shared libraries: libpng12.so.0: cannot open shared object file: No such file or directory
+```
+Unfortunately, `opkg` is too simple to track down `minidlna` dependencies has been changed and `minidlna` should be re-installed too. So, you have to do that manually:
+```
+# opkg --autoremove remove minidlna
+# opkg install minidlna
+```
 
 ## Internals
 
