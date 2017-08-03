@@ -41,11 +41,12 @@ php5-mod-zip
 wget -O - http://download.owncloud.org/community/owncloud-8.2.1.tar.bz2 | \
 bzip2 -cd | tar -xvC /opt/share/www/
 ```
-* Add following strings at the end of `/opt/etc/lighttpd/lighttpd.conf`:
+* Add following strings at the end of `/opt/etc/lighttpd/conf.d/owncloud.conf`:
 ```
 server.modules += ( "mod_fastcgi",
                     "mod_access"
 )
+server.port = 81
 
 fastcgi.server = (
   ".php" =>
