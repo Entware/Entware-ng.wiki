@@ -43,9 +43,6 @@ bzip2 -cd | tar -xvC /opt/share/www/
 ```
 * Add following strings at the end of `/opt/etc/lighttpd/conf.d/owncloud.conf`:
 ```
-server.modules += ( "mod_fastcgi",
-                    "mod_access"
-)
 server.port = 81
 
 fastcgi.server = (
