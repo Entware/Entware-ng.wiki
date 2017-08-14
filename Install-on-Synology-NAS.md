@@ -51,7 +51,7 @@ Note: As of DSM 6.0, `/etc/rc.local` is no longer executed as part of the boot p
 (1) Documented in the [Synology DSM6.0 3rd-Party Package Developer Guide](https://developer.synology.com/download/developer-guide.pdf), custom startup scripts should be placed in [/usr/local/etc/rc.d](https://developer.synology.com/download/developer-guide.pdf#page=95) (alt [image capture](http://i.imgur.com/FXeL084.png)).
 
 Example:
-`$>sudo vi /usr/local/etc/rc.d/ entware-startup.sh`
+`$>sudo vi /usr/local/etc/rc.d/entware-startup.sh`
 
 **entware-startup.sh**
 ```
