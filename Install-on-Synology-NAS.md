@@ -48,7 +48,7 @@ at the end of this file, but before 'exit 0'. The last line ensures that Entware
 
 Note: As of DSM 6.0, `/etc/rc.local` is no longer executed as part of the boot process (see [this thread](https://forum.synology.com/enu/viewtopic.php?t=116174)). Instead you have two options. 
 
-(1) Documented in the [Synology DSM6.0 3rd-Party Package Developer Guide](https://developer.synology.com/download/developer-guide.pdf), custom startup scripts should be placed in [/usr/local/etc/rc.d](https://developer.synology.com/download/developer-guide.pdf#page=95) (alt [image capture](http://i.imgur.com/FXeL084.png).
+(1) Documented in the [Synology DSM6.0 3rd-Party Package Developer Guide](https://developer.synology.com/download/developer-guide.pdf), custom startup scripts should be placed in [/usr/local/etc/rc.d](https://developer.synology.com/download/developer-guide.pdf#page=95) (alt [image capture](http://i.imgur.com/FXeL084.png)).
 
 Example:
 `$>sudo vi /usr/local/etc/rc.d/ entware-startup.sh`
