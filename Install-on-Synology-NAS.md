@@ -46,7 +46,36 @@ wget -O - http://pkg.entware.net/binaries/mipsel/installer/installer.sh | /bin/s
 ```
 at the end of this file, but before 'exit 0'. The last line ensures that Entware services will be started at boot.
 
-Note: As of DSM 6.1, `/etc/rc.local` is no longer executed as part of the boot process (see [this thread](https://forum.synology.com/enu/viewtopic.php?t=116174)). Instead, you'll want to use the Task Scheduler to create a triggered task that runs on boot. Paste the lines above as your user-defined script.
+Note: As of DSM 6.0, `/etc/rc.local` is no longer executed as part of the boot process (see [this thread](https://forum.synology.com/enu/viewtopic.php?t=116174)). Instead you have two options. 
+
+(1) Documented in the [Synology DSM6.0 3rd-Party Package Developer Guide](https://developer.synology.com/download/developer-guide.pdfg), custom startup scripts should be placed in [/usr/local/etc/rc.d](https://developer.synology.com/download/developer-guide.pdf#Run Scripts When the System Boots) (alt [image capture](http://i.imgur.com/FXeL084.png).
+
+Example:
+`$>sudo vi /usr/local/etc/rc.d/ entware-startup.sh`
+
+**entware-startup.sh**
+```
+#!/bin/sh
+
+case $1 in
+    start)
+    mkdir -p /opt
+    mount -o bind /volume1/@entware-ng/opt /opt
+    /opt/etc/init.d/rc.unslung start
+    ;;
+    stop)
+    ;;
+esac
+```
+
+(2) Alternatively, make an executable script and use the Task Scheduler to create a triggered task that runs on boot. The script would contain:
+```
+#!/bin/sh
+
+mkdir -p /opt
+mount -o bind /volume1/@entware-ng/opt /opt
+/opt/etc/init.d/rc.unslung start
+```
 
 **5**. Add the following line in the end of `/root/.profile` file
 ```
