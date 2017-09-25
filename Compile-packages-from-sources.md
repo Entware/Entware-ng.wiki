@@ -1,8 +1,8 @@
-Make sure that there is at least 7 GB of free disk space. You need aprox. 32 GB of free space to compile whole repository.
+Make sure that there are at least 7 GB of free disk space. You need approx. 32 GB of free space to compile the whole repository.
 
 ### Install Dependencies
 
-Entware-ng uses [OpenWrt Buildroot](https://wiki.openwrt.org/about/toolchain), please [install its dependencies](http://wiki.openwrt.org/doc/howto/buildroot.exigence#install_procedure_on_linux) first. Also, there's some package-specific dependencies:
+Entware-ng uses [OpenWrt Buildroot](https://wiki.openwrt.org/about/toolchain), please [install its dependencies](http://wiki.openwrt.org/doc/howto/buildroot.exigence#install_procedure_on_linux) first. Also, there a some package-specific dependencies:
 
 | Package | Dependencies |
 |---------|--------------|
@@ -36,7 +36,7 @@ cp configs/mipselsf.config .config
 make 
 ```
 
-Please refer [OpenWrt buildroot documentation](http://wiki.openwrt.org/about/toolchain) for more details.
+Please refer to [OpenWrt buildroot documentation](http://wiki.openwrt.org/about/toolchain) for more details.
 
 ### Tips
 
@@ -62,4 +62,4 @@ make package/compile
 This can also be used in case you don't need to build all packages. Replace the last command with the command to build the package you need.
 
 ### Error in tools or toolchain
-In case there is an error in the tools/install or toolchain/install phase, and you do change your configuration, remember to run a `make dirclean` instead of `make clean`. To clean only one specific part you can run a `make toolchain/uClibc/headers/clean` for example.
+In case there is an error in the tools/install or toolchain/install phase, and you change your configuration, remember to run a `make dirclean` instead of `make clean`. To clean only one specific part you can run a `make toolchain/uClibc/headers/clean` for example.
