@@ -75,7 +75,7 @@ Some information about toolchains:
 See how to [[Compile packages from sources|Compile packages from sources]] if you wish to edit or add packages.
 
 
-Every binary from repo uses no any libraries outside of `/opt` folder. No any kernel modules are provided as long as it may be (and will do!) incompatible with current firmware. 
+Every binary from the repo uses no library from outside the `/opt` folder. No kernel modules are provided as long as they may be (and will be!) incompatible with current firmware. 
 
 
 ## Contacts
