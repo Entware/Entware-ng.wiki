@@ -38,26 +38,6 @@ Starting rtorrent... done.
 
 Open WebUI `http:<device IP>:81/rutorrent` and control download jobs.
 
-## Notes
-To work need to do some steps:
-
-1. after run from /opt/sbin the ./lighttpd -f /opt/etc/lighttpd/lighttpd.conf I found some errors. 
-2. go to "/opt/etc/lighttpd/conf.d" and then rename all conf to bkp exept one 99 and result is there:
-
-elrengo@RT-AC3100:/opt/etc/lighttpd/conf.d# ls -l
--rw-r--r-- 1 elrengo root 935 Apr 19 09:03 20-auth.conf.bkp
--rw-r--r-- 1 elrengo root 39 Apr 19 09:03 20-authn_file.conf
--rw-r--r-- 1 elrengo root 4363 Apr 19 09:03 30-fastcgi.conf.bkp
--rw-r--r-- 1 elrengo root 1349 Apr 19 09:03 30-scgi.conf.bkp
--rw-rw-rw- 1 elrengo root 814 Apr 30 15:11 99-rtorrent-fastcgi-scgi-auth.conf
-
-3. When I run again I found these error:
-
-elrengo@RT-AC3100:/opt/sbin# ./lighttpd -f /opt/etc/lighttpd/lighttpd.conf
-2017-05-11 17:55:20: (plugin.c.227) dlopen() failed for: /opt/lib/lighttpd/mod_authn_file.so /opt/lib/lighttpd/mod_authn_file.so: cannot open shared object file: No such file or directory
-
-4. Then install this package: opkg install lighttpd-mod-authn_file
-5. Then launch lighttpd by running: /opt/etc/init.d/S80lighttpd start
 
 ## Links
 
