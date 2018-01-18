@@ -15,7 +15,7 @@ iptables -I INPUT -p udp --destination-port 51413 -j ACCEPT
 ## Installation
 
 ```
-opkg install transmission-web transmission-daemon-openssl nano ca-certificates
+opkg install transmission-web transmission-daemon-openssl nano
 ```
 Create the data directories (adjust as desired):
 ```
@@ -91,6 +91,7 @@ done
 Make it executable and start transmission again:
 ```
 chmod +x /opt/etc/transmission/tr_added.sh
+opkg install ca-certificates
 /opt/etc/init.d/S88transmission start
 ```
 Check syslog after adding new torrent too see what trackers was added.
